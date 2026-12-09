@@ -1,0 +1,307 @@
+{
+  "models": {
+    "Логистическая регрессия": {
+      "name": "Логистическая регрессия",
+      "accuracy": 0.7828,
+      "precision": 0.7880281690140845,
+      "recall": 0.8221895664952241,
+      "f1": 0.8047464940668824,
+      "roc_auc": 0.8587066396848364,
+      "cv_f1_mean": 0.8115286229172074,
+      "cv_f1_std": 0.0038670711464212516,
+      "mae_rating": 0.8193437469920063,
+      "fit_seconds": 0.031618000008165836
+    },
+    "Решающее дерево": {
+      "name": "Решающее дерево",
+      "accuracy": 0.8092,
+      "precision": 0.7962466487935657,
+      "recall": 0.8728875826598089,
+      "f1": 0.832807570977918,
+      "roc_auc": 0.867376928728876,
+      "cv_f1_mean": 0.8308382843966621,
+      "cv_f1_std": 0.007945059526411512,
+      "mae_rating": 0.7597363667322821,
+      "fit_seconds": 0.04253740003332496
+    },
+    "Случайный лес": {
+      "name": "Случайный лес",
+      "accuracy": 0.8172,
+      "precision": 0.7981530343007915,
+      "recall": 0.8890521675238795,
+      "f1": 0.8411539798401112,
+      "roc_auc": 0.9064133883893408,
+      "cv_f1_mean": 0.8507598478299352,
+      "cv_f1_std": 0.007343869995823861,
+      "mae_rating": 0.6830888086632148,
+      "fit_seconds": 0.3508841000730172
+    },
+    "Градиентный бустинг": {
+      "name": "Градиентный бустинг",
+      "accuracy": 0.8476,
+      "precision": 0.8288590604026845,
+      "recall": 0.9074210139603233,
+      "f1": 0.8663626797614872,
+      "roc_auc": 0.9221302830189287,
+      "cv_f1_mean": 0.8621543066549481,
+      "cv_f1_std": 0.004649011365492761,
+      "mae_rating": 0.6180960399053642,
+      "fit_seconds": 2.8507426000433043
+    }
+  },
+  "details": {
+    "best_model": "Градиентный бустинг",
+    "feature_count": 41,
+    "features": [
+      "user_skill_rank",
+      "user_time_limit",
+      "user_target_kcal",
+      "user_hurry",
+      "recipe_time",
+      "recipe_difficulty",
+      "recipe_portions",
+      "recipe_kcal",
+      "recipe_flavor_balance",
+      "recipe_ingredients",
+      "recipe_key_ingredients",
+      "recipe_steps",
+      "recipe_equipment",
+      "time_over_limit",
+      "kcal_gap",
+      "skill_gap",
+      "seasonality_now",
+      "is_favourite_class",
+      "user_pref_sweet",
+      "recipe_taste_sweet",
+      "user_pref_sour",
+      "recipe_taste_sour",
+      "user_pref_salty",
+      "recipe_taste_salty",
+      "user_pref_bitter",
+      "recipe_taste_bitter",
+      "user_pref_umami",
+      "recipe_taste_umami",
+      "user_pref_spicy",
+      "recipe_taste_spicy",
+      "class_soup",
+      "class_salad",
+      "class_main",
+      "class_side",
+      "class_breakfast",
+      "class_baking",
+      "class_drink",
+      "season_spring",
+      "season_summer",
+      "season_autumn",
+      "season_winter"
+    ],
+    "train_rows": 7500,
+    "test_rows": 2500,
+    "train_users": 300,
+    "test_users": 100,
+    "liked_share": 0.5465,
+    "confusion_matrix": [
+      [
+        884,
+        255
+      ],
+      [
+        126,
+        1235
+      ]
+    ],
+    "classification_report": {
+      "не понравится": {
+        "precision": 0.8752475247524752,
+        "recall": 0.7761194029850746,
+        "f1-score": 0.8227082363890181,
+        "support": 1139.0
+      },
+      "понравится": {
+        "precision": 0.8288590604026845,
+        "recall": 0.9074210139603233,
+        "f1-score": 0.8663626797614872,
+        "support": 1361.0
+      },
+      "accuracy": 0.8476,
+      "macro avg": {
+        "precision": 0.8520532925775799,
+        "recall": 0.841770208472699,
+        "f1-score": 0.8445354580752527,
+        "support": 2500.0
+      },
+      "weighted avg": {
+        "precision": 0.8499936447604493,
+        "recall": 0.8476,
+        "f1-score": 0.8464737153609904,
+        "support": 2500.0
+      }
+    },
+    "feature_importances": [
+      {
+        "feature": "time_over_limit",
+        "importance": 0.5668903614287397
+      },
+      {
+        "feature": "skill_gap",
+        "importance": 0.0728972637211045
+      },
+      {
+        "feature": "user_pref_salty",
+        "importance": 0.07004030099981241
+      },
+      {
+        "feature": "kcal_gap",
+        "importance": 0.031471860027169854
+      },
+      {
+        "feature": "user_hurry",
+        "importance": 0.03141690821595376
+      },
+      {
+        "feature": "is_favourite_class",
+        "importance": 0.030456690635762267
+      },
+      {
+        "feature": "user_pref_umami",
+        "importance": 0.030285963522270816
+      },
+      {
+        "feature": "user_pref_sweet",
+        "importance": 0.02872915386583642
+      },
+      {
+        "feature": "user_pref_spicy",
+        "importance": 0.017089754383715662
+      },
+      {
+        "feature": "user_pref_sour",
+        "importance": 0.016995372904908844
+      },
+      {
+        "feature": "recipe_taste_salty",
+        "importance": 0.0163476292646037
+      },
+      {
+        "feature": "recipe_taste_sweet",
+        "importance": 0.0125907857492763
+      },
+      {
+        "feature": "user_time_limit",
+        "importance": 0.012272955192698245
+      },
+      {
+        "feature": "recipe_time",
+        "importance": 0.010388907180967131
+      },
+      {
+        "feature": "recipe_taste_umami",
+        "importance": 0.010130851994879052
+      },
+      {
+        "feature": "user_pref_bitter",
+        "importance": 0.009298237073299905
+      },
+      {
+        "feature": "seasonality_now",
+        "importance": 0.00801203374878952
+      },
+      {
+        "feature": "recipe_taste_sour",
+        "importance": 0.004758338305077169
+      },
+      {
+        "feature": "recipe_taste_spicy",
+        "importance": 0.004238927411951884
+      },
+      {
+        "feature": "recipe_flavor_balance",
+        "importance": 0.004195382602522879
+      },
+      {
+        "feature": "recipe_kcal",
+        "importance": 0.002742030318537737
+      },
+      {
+        "feature": "recipe_taste_bitter",
+        "importance": 0.0024839907442470916
+      },
+      {
+        "feature": "user_skill_rank",
+        "importance": 0.0020549170190154375
+      },
+      {
+        "feature": "user_target_kcal",
+        "importance": 0.0013036311398876574
+      },
+      {
+        "feature": "recipe_ingredients",
+        "importance": 0.001070114734356324
+      },
+      {
+        "feature": "class_drink",
+        "importance": 0.000558528467027378
+      },
+      {
+        "feature": "recipe_steps",
+        "importance": 0.00043160733295491643
+      },
+      {
+        "feature": "season_spring",
+        "importance": 0.0002777476128882276
+      },
+      {
+        "feature": "recipe_key_ingredients",
+        "importance": 0.00025975144012623744
+      },
+      {
+        "feature": "season_summer",
+        "importance": 0.00018551482372245845
+      },
+      {
+        "feature": "season_winter",
+        "importance": 6.613493222527389e-05
+      },
+      {
+        "feature": "class_side",
+        "importance": 5.835320567138944e-05
+      },
+      {
+        "feature": "recipe_difficulty",
+        "importance": 0.0
+      },
+      {
+        "feature": "recipe_portions",
+        "importance": 0.0
+      },
+      {
+        "feature": "recipe_equipment",
+        "importance": 0.0
+      },
+      {
+        "feature": "class_soup",
+        "importance": 0.0
+      },
+      {
+        "feature": "class_salad",
+        "importance": 0.0
+      },
+      {
+        "feature": "class_main",
+        "importance": 0.0
+      },
+      {
+        "feature": "class_breakfast",
+        "importance": 0.0
+      },
+      {
+        "feature": "class_baking",
+        "importance": 0.0
+      },
+      {
+        "feature": "season_autumn",
+        "importance": 0.0
+      }
+    ]
+  }
+}

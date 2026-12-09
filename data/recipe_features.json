@@ -1,0 +1,727 @@
+[
+  {
+    "cuisine": "russian",
+    "difficulty_rank": 2,
+    "dish_class": "soup",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "borsch",
+    "ingredient_count": 13,
+    "kcal": 309,
+    "key_ingredient_count": 8,
+    "name": "Борщ",
+    "portions": 6,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.6,
+      "summer": 0.6,
+      "winter": 0.9
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 3,
+      "salty": 5,
+      "sour": 5,
+      "spicy": 3,
+      "sweet": 7,
+      "umami": 8
+    },
+    "time": 120
+  },
+  {
+    "cuisine": "russian",
+    "difficulty_rank": 1,
+    "dish_class": "salad",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "olivier",
+    "ingredient_count": 9,
+    "kcal": 205,
+    "key_ingredient_count": 5,
+    "name": "Салат Оливье",
+    "portions": 6,
+    "seasonality": {
+      "autumn": 0.71,
+      "spring": 0.71,
+      "summer": 0.71,
+      "winter": 0.71
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 0,
+      "salty": 5,
+      "sour": 2,
+      "spicy": 3,
+      "sweet": 4,
+      "umami": 2
+    },
+    "time": 60
+  },
+  {
+    "cuisine": "russian",
+    "difficulty_rank": 1,
+    "dish_class": "side",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "buckwheat_mushroom",
+    "ingredient_count": 7,
+    "kcal": 481,
+    "key_ingredient_count": 5,
+    "name": "Гречневая каша с грибами",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 1,
+      "summer": 1,
+      "winter": 1
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 0,
+      "salty": 5,
+      "sour": 0,
+      "spicy": 3,
+      "sweet": 2,
+      "umami": 3
+    },
+    "time": 30
+  },
+  {
+    "cuisine": "french",
+    "difficulty_rank": 1,
+    "dish_class": "breakfast",
+    "equipment_count": 3,
+    "flavor_balance": 0.4423076923076923,
+    "id": "omelette",
+    "ingredient_count": 5,
+    "kcal": 609,
+    "key_ingredient_count": 4,
+    "name": "Омлет с сыром",
+    "portions": 1,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 1,
+      "summer": 1,
+      "winter": 1
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 0,
+      "salty": 8,
+      "sour": 0,
+      "spicy": 0,
+      "sweet": 0,
+      "umami": 5
+    },
+    "time": 10
+  },
+  {
+    "cuisine": "middle_east",
+    "difficulty_rank": 1,
+    "dish_class": "breakfast",
+    "equipment_count": 2,
+    "flavor_balance": 1.0,
+    "id": "shakshuka",
+    "ingredient_count": 10,
+    "kcal": 413,
+    "key_ingredient_count": 6,
+    "name": "Шакшука",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.71,
+      "summer": 1,
+      "winter": 0.57
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 4,
+      "salty": 5,
+      "sour": 3,
+      "spicy": 5,
+      "sweet": 2,
+      "umami": 5
+    },
+    "time": 25
+  },
+  {
+    "cuisine": "italian",
+    "difficulty_rank": 2,
+    "dish_class": "main",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "pasta_carbonara",
+    "ingredient_count": 8,
+    "kcal": 973,
+    "key_ingredient_count": 5,
+    "name": "Паста карбонара",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 1,
+      "summer": 1,
+      "winter": 1
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 1,
+      "salty": 13,
+      "sour": 0,
+      "spicy": 6,
+      "sweet": 0,
+      "umami": 11
+    },
+    "time": 25
+  },
+  {
+    "cuisine": "italian",
+    "difficulty_rank": 1,
+    "dish_class": "main",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "pasta_pomodoro",
+    "ingredient_count": 8,
+    "kcal": 530,
+    "key_ingredient_count": 5,
+    "name": "Паста с томатным соусом",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 0.83,
+      "spring": 0.67,
+      "summer": 1,
+      "winter": 0.67
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 2,
+      "salty": 5,
+      "sour": 6,
+      "spicy": 6,
+      "sweet": 0,
+      "umami": 7
+    },
+    "time": 20
+  },
+  {
+    "cuisine": "italian",
+    "difficulty_rank": 3,
+    "dish_class": "main",
+    "equipment_count": 2,
+    "flavor_balance": 1.0,
+    "id": "risotto_mushroom",
+    "ingredient_count": 9,
+    "kcal": 780,
+    "key_ingredient_count": 6,
+    "name": "Ризотто с белыми грибами",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.86,
+      "summer": 1,
+      "winter": 0.86
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 1,
+      "salty": 9,
+      "sour": 0,
+      "spicy": 3,
+      "sweet": 2,
+      "umami": 10
+    },
+    "time": 45
+  },
+  {
+    "cuisine": "greek",
+    "difficulty_rank": 1,
+    "dish_class": "salad",
+    "equipment_count": 2,
+    "flavor_balance": 1.0,
+    "id": "greek_salad",
+    "ingredient_count": 8,
+    "kcal": 455,
+    "key_ingredient_count": 5,
+    "name": "Греческий салат",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 0.86,
+      "spring": 0.71,
+      "summer": 1,
+      "winter": 0.57
+    },
+    "step_count": 2,
+    "tastes": {
+      "bitter": 1,
+      "salty": 9,
+      "sour": 8,
+      "spicy": 0,
+      "sweet": 2,
+      "umami": 3
+    },
+    "time": 15
+  },
+  {
+    "cuisine": "middle_east",
+    "difficulty_rank": 1,
+    "dish_class": "salad",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "hummus",
+    "ingredient_count": 7,
+    "kcal": 568,
+    "key_ingredient_count": 5,
+    "name": "Хумус",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 1,
+      "summer": 1,
+      "winter": 1
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 3,
+      "salty": 5,
+      "sour": 5,
+      "spicy": 3,
+      "sweet": 0,
+      "umami": 0
+    },
+    "time": 20
+  },
+  {
+    "cuisine": "middle_east",
+    "difficulty_rank": 1,
+    "dish_class": "soup",
+    "equipment_count": 4,
+    "flavor_balance": 1.0,
+    "id": "lentil_soup",
+    "ingredient_count": 8,
+    "kcal": 329,
+    "key_ingredient_count": 5,
+    "name": "Суп-пюре из красной чечевицы",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.83,
+      "summer": 0.83,
+      "winter": 1
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 3,
+      "salty": 5,
+      "sour": 0,
+      "spicy": 3,
+      "sweet": 4,
+      "umami": 0
+    },
+    "time": 35
+  },
+  {
+    "cuisine": "european",
+    "difficulty_rank": 1,
+    "dish_class": "main",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "baked_salmon",
+    "ingredient_count": 7,
+    "kcal": 545,
+    "key_ingredient_count": 3,
+    "name": "Лосось, запеченный с лимоном",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 0.8,
+      "spring": 1,
+      "summer": 1,
+      "winter": 0.8
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 1,
+      "salty": 5,
+      "sour": 5,
+      "spicy": 6,
+      "sweet": 0,
+      "umami": 3
+    },
+    "time": 30
+  },
+  {
+    "cuisine": "russian",
+    "difficulty_rank": 2,
+    "dish_class": "main",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "chicken_cutlets",
+    "ingredient_count": 8,
+    "kcal": 485,
+    "key_ingredient_count": 6,
+    "name": "Котлеты из курицы",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 1,
+      "summer": 1,
+      "winter": 1
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 0,
+      "salty": 5,
+      "sour": 0,
+      "spicy": 3,
+      "sweet": 2,
+      "umami": 4
+    },
+    "time": 40
+  },
+  {
+    "cuisine": "european",
+    "difficulty_rank": 2,
+    "dish_class": "main",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "beef_stew",
+    "ingredient_count": 10,
+    "kcal": 489,
+    "key_ingredient_count": 6,
+    "name": "Говядина, тушеная с овощами",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.86,
+      "summer": 0.86,
+      "winter": 1
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 2,
+      "salty": 5,
+      "sour": 3,
+      "spicy": 6,
+      "sweet": 4,
+      "umami": 8
+    },
+    "time": 120
+  },
+  {
+    "cuisine": "french",
+    "difficulty_rank": 2,
+    "dish_class": "main",
+    "equipment_count": 4,
+    "flavor_balance": 1.0,
+    "id": "ratatouille",
+    "ingredient_count": 9,
+    "kcal": 241,
+    "key_ingredient_count": 7,
+    "name": "Рататуй",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 0.88,
+      "spring": 0.38,
+      "summer": 1,
+      "winter": 0.38
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 4,
+      "salty": 5,
+      "sour": 3,
+      "spicy": 3,
+      "sweet": 2,
+      "umami": 3
+    },
+    "time": 60
+  },
+  {
+    "cuisine": "european",
+    "difficulty_rank": 1,
+    "dish_class": "soup",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "pumpkin_soup",
+    "ingredient_count": 9,
+    "kcal": 215,
+    "key_ingredient_count": 6,
+    "name": "Крем-суп из тыквы",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.71,
+      "summer": 0.71,
+      "winter": 1
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 1,
+      "salty": 5,
+      "sour": 0,
+      "spicy": 6,
+      "sweet": 7,
+      "umami": 0
+    },
+    "time": 40
+  },
+  {
+    "cuisine": "modern",
+    "difficulty_rank": 1,
+    "dish_class": "breakfast",
+    "equipment_count": 2,
+    "flavor_balance": 0.39285714285714285,
+    "id": "oat_pancake",
+    "ingredient_count": 5,
+    "kcal": 506,
+    "key_ingredient_count": 4,
+    "name": "Овсяноблин",
+    "portions": 1,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 1,
+      "summer": 1,
+      "winter": 1
+    },
+    "step_count": 2,
+    "tastes": {
+      "bitter": 0,
+      "salty": 5,
+      "sour": 0,
+      "spicy": 0,
+      "sweet": 0,
+      "umami": 2
+    },
+    "time": 10
+  },
+  {
+    "cuisine": "modern",
+    "difficulty_rank": 1,
+    "dish_class": "drink",
+    "equipment_count": 2,
+    "flavor_balance": 0.5625,
+    "id": "green_smoothie",
+    "ingredient_count": 5,
+    "kcal": 245,
+    "key_ingredient_count": 4,
+    "name": "Зеленый смузи",
+    "portions": 1,
+    "seasonality": {
+      "autumn": 0.8,
+      "spring": 0.8,
+      "summer": 0.8,
+      "winter": 0.8
+    },
+    "step_count": 2,
+    "tastes": {
+      "bitter": 2,
+      "salty": 0,
+      "sour": 2,
+      "spicy": 0,
+      "sweet": 12,
+      "umami": 0
+    },
+    "time": 5
+  },
+  {
+    "cuisine": "russian",
+    "difficulty_rank": 1,
+    "dish_class": "salad",
+    "equipment_count": 3,
+    "flavor_balance": 0.75,
+    "id": "vinaigrette",
+    "ingredient_count": 8,
+    "kcal": 205,
+    "key_ingredient_count": 5,
+    "name": "Винегрет",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 0.83,
+      "spring": 0.5,
+      "summer": 0.5,
+      "winter": 0.83
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 0,
+      "salty": 5,
+      "sour": 5,
+      "spicy": 0,
+      "sweet": 7,
+      "umami": 0
+    },
+    "time": 50
+  },
+  {
+    "cuisine": "asian",
+    "difficulty_rank": 1,
+    "dish_class": "main",
+    "equipment_count": 3,
+    "flavor_balance": 1.0,
+    "id": "fried_rice_veg",
+    "ingredient_count": 8,
+    "kcal": 583,
+    "key_ingredient_count": 6,
+    "name": "Рис с овощами по-азиатски",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.75,
+      "summer": 0.88,
+      "winter": 0.88
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 0,
+      "salty": 4,
+      "sour": 0,
+      "spicy": 3,
+      "sweet": 4,
+      "umami": 4
+    },
+    "time": 30
+  },
+  {
+    "cuisine": "russian",
+    "difficulty_rank": 1,
+    "dish_class": "baking",
+    "equipment_count": 4,
+    "flavor_balance": 0.625,
+    "id": "apple_charlotte",
+    "ingredient_count": 5,
+    "kcal": 371,
+    "key_ingredient_count": 4,
+    "name": "Шарлотка с яблоками",
+    "portions": 6,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.8,
+      "summer": 0.8,
+      "winter": 1
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 0,
+      "salty": 0,
+      "sour": 2,
+      "spicy": 0,
+      "sweet": 8,
+      "umami": 2
+    },
+    "time": 60
+  },
+  {
+    "cuisine": "modern",
+    "difficulty_rank": 2,
+    "dish_class": "main",
+    "equipment_count": 4,
+    "flavor_balance": 1.0,
+    "id": "turkey_cutlets",
+    "ingredient_count": 8,
+    "kcal": 355,
+    "key_ingredient_count": 5,
+    "name": "Котлеты из индейки с кабачком",
+    "portions": 4,
+    "seasonality": {
+      "autumn": 1,
+      "spring": 0.83,
+      "summer": 1,
+      "winter": 0.83
+    },
+    "step_count": 4,
+    "tastes": {
+      "bitter": 1,
+      "salty": 5,
+      "sour": 0,
+      "spicy": 6,
+      "sweet": 2,
+      "umami": 4
+    },
+    "time": 35
+  },
+  {
+    "cuisine": "italian",
+    "difficulty_rank": 1,
+    "dish_class": "salad",
+    "equipment_count": 2,
+    "flavor_balance": 1.0,
+    "id": "tomato_basil_salad",
+    "ingredient_count": 6,
+    "kcal": 185,
+    "key_ingredient_count": 3,
+    "name": "Салат из помидоров с базиликом",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 0.75,
+      "spring": 0.5,
+      "summer": 1,
+      "winter": 0.5
+    },
+    "step_count": 2,
+    "tastes": {
+      "bitter": 2,
+      "salty": 5,
+      "sour": 8,
+      "spicy": 0,
+      "sweet": 2,
+      "umami": 3
+    },
+    "time": 10
+  },
+  {
+    "cuisine": "european",
+    "difficulty_rank": 1,
+    "dish_class": "main",
+    "equipment_count": 2,
+    "flavor_balance": 1.0,
+    "id": "cod_steamed",
+    "ingredient_count": 7,
+    "kcal": 310,
+    "key_ingredient_count": 5,
+    "name": "Треска на пару с овощами",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 0.83,
+      "spring": 0.67,
+      "summer": 0.83,
+      "winter": 0.67
+    },
+    "step_count": 3,
+    "tastes": {
+      "bitter": 1,
+      "salty": 5,
+      "sour": 5,
+      "spicy": 0,
+      "sweet": 2,
+      "umami": 2
+    },
+    "time": 35
+  },
+  {
+    "cuisine": "modern",
+    "difficulty_rank": 1,
+    "dish_class": "salad",
+    "equipment_count": 2,
+    "flavor_balance": 1.0,
+    "id": "spinach_cheese_salad",
+    "ingredient_count": 6,
+    "kcal": 535,
+    "key_ingredient_count": 4,
+    "name": "Салат со шпинатом, сыром и орехом",
+    "portions": 2,
+    "seasonality": {
+      "autumn": 0.8,
+      "spring": 0.8,
+      "summer": 0.8,
+      "winter": 0.6
+    },
+    "step_count": 2,
+    "tastes": {
+      "bitter": 5,
+      "salty": 8,
+      "sour": 5,
+      "spicy": 0,
+      "sweet": 0,
+      "umami": 3
+    },
+    "time": 15
+  }
+]

@@ -96,3 +96,4 @@ Microsoft Word нужен только для автоматической сб�
 документа.
 # A-system-of-recipes-and-culinary-recommendations
 # The-SWI-Prolog-recipe-and-culinary-recommendation-system
+# The-SWI-Prolog-recipe-and-culinary-recommendation-system

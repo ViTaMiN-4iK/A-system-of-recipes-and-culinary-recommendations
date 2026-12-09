@@ -1,0 +1,3275 @@
+{
+  "edge_count": 426,
+  "edges": [
+    {
+      "from": "vegetable",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "root_vegetable",
+      "label": "является разновидностью",
+      "to": "vegetable",
+      "type": "is_a"
+    },
+    {
+      "from": "leafy",
+      "label": "является разновидностью",
+      "to": "vegetable",
+      "type": "is_a"
+    },
+    {
+      "from": "nightshade",
+      "label": "является разновидностью",
+      "to": "vegetable",
+      "type": "is_a"
+    },
+    {
+      "from": "allium",
+      "label": "является разновидностью",
+      "to": "vegetable",
+      "type": "is_a"
+    },
+    {
+      "from": "squash",
+      "label": "является разновидностью",
+      "to": "vegetable",
+      "type": "is_a"
+    },
+    {
+      "from": "fruit",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "berry",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "mushroom",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "animal_protein",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "meat",
+      "label": "является разновидностью",
+      "to": "animal_protein",
+      "type": "is_a"
+    },
+    {
+      "from": "poultry",
+      "label": "является разновидностью",
+      "to": "meat",
+      "type": "is_a"
+    },
+    {
+      "from": "red_meat",
+      "label": "является разновидностью",
+      "to": "meat",
+      "type": "is_a"
+    },
+    {
+      "from": "fish",
+      "label": "является разновидностью",
+      "to": "animal_protein",
+      "type": "is_a"
+    },
+    {
+      "from": "seafood",
+      "label": "является разновидностью",
+      "to": "animal_protein",
+      "type": "is_a"
+    },
+    {
+      "from": "egg_cat",
+      "label": "является разновидностью",
+      "to": "animal_protein",
+      "type": "is_a"
+    },
+    {
+      "from": "dairy",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "hard_dairy",
+      "label": "является разновидностью",
+      "to": "dairy",
+      "type": "is_a"
+    },
+    {
+      "from": "fermented_dairy",
+      "label": "является разновидностью",
+      "to": "dairy",
+      "type": "is_a"
+    },
+    {
+      "from": "grain",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "gluten_grain",
+      "label": "является разновидностью",
+      "to": "grain",
+      "type": "is_a"
+    },
+    {
+      "from": "gluten_free_grain",
+      "label": "является разновидностью",
+      "to": "grain",
+      "type": "is_a"
+    },
+    {
+      "from": "legume",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "nut",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "oil",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "spice",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "herb",
+      "label": "является разновидностью",
+      "to": "spice",
+      "type": "is_a"
+    },
+    {
+      "from": "sweetener",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "sauce",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "other",
+      "label": "является разновидностью",
+      "to": "food",
+      "type": "is_a"
+    },
+    {
+      "from": "potato",
+      "label": "относится к категории",
+      "to": "root_vegetable",
+      "type": "belongs_to"
+    },
+    {
+      "from": "carrot",
+      "label": "относится к категории",
+      "to": "root_vegetable",
+      "type": "belongs_to"
+    },
+    {
+      "from": "beet",
+      "label": "относится к категории",
+      "to": "root_vegetable",
+      "type": "belongs_to"
+    },
+    {
+      "from": "radish",
+      "label": "относится к категории",
+      "to": "root_vegetable",
+      "type": "belongs_to"
+    },
+    {
+      "from": "cabbage",
+      "label": "относится к категории",
+      "to": "leafy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "spinach",
+      "label": "относится к категории",
+      "to": "leafy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "lettuce",
+      "label": "относится к категории",
+      "to": "leafy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "tomato",
+      "label": "относится к категории",
+      "to": "nightshade",
+      "type": "belongs_to"
+    },
+    {
+      "from": "bell_pepper",
+      "label": "относится к категории",
+      "to": "nightshade",
+      "type": "belongs_to"
+    },
+    {
+      "from": "eggplant",
+      "label": "относится к категории",
+      "to": "nightshade",
+      "type": "belongs_to"
+    },
+    {
+      "from": "onion",
+      "label": "относится к категории",
+      "to": "allium",
+      "type": "belongs_to"
+    },
+    {
+      "from": "garlic",
+      "label": "относится к категории",
+      "to": "allium",
+      "type": "belongs_to"
+    },
+    {
+      "from": "zucchini",
+      "label": "относится к категории",
+      "to": "squash",
+      "type": "belongs_to"
+    },
+    {
+      "from": "pumpkin",
+      "label": "относится к категории",
+      "to": "squash",
+      "type": "belongs_to"
+    },
+    {
+      "from": "cucumber",
+      "label": "относится к категории",
+      "to": "squash",
+      "type": "belongs_to"
+    },
+    {
+      "from": "apple",
+      "label": "относится к категории",
+      "to": "fruit",
+      "type": "belongs_to"
+    },
+    {
+      "from": "lemon",
+      "label": "относится к категории",
+      "to": "fruit",
+      "type": "belongs_to"
+    },
+    {
+      "from": "banana",
+      "label": "относится к категории",
+      "to": "fruit",
+      "type": "belongs_to"
+    },
+    {
+      "from": "strawberry",
+      "label": "относится к категории",
+      "to": "berry",
+      "type": "belongs_to"
+    },
+    {
+      "from": "champignon",
+      "label": "относится к категории",
+      "to": "mushroom",
+      "type": "belongs_to"
+    },
+    {
+      "from": "porcini",
+      "label": "относится к категории",
+      "to": "mushroom",
+      "type": "belongs_to"
+    },
+    {
+      "from": "beef",
+      "label": "относится к категории",
+      "to": "red_meat",
+      "type": "belongs_to"
+    },
+    {
+      "from": "pork",
+      "label": "относится к категории",
+      "to": "red_meat",
+      "type": "belongs_to"
+    },
+    {
+      "from": "chicken",
+      "label": "относится к категории",
+      "to": "poultry",
+      "type": "belongs_to"
+    },
+    {
+      "from": "turkey",
+      "label": "относится к категории",
+      "to": "poultry",
+      "type": "belongs_to"
+    },
+    {
+      "from": "bacon",
+      "label": "относится к категории",
+      "to": "red_meat",
+      "type": "belongs_to"
+    },
+    {
+      "from": "salmon",
+      "label": "относится к категории",
+      "to": "fish",
+      "type": "belongs_to"
+    },
+    {
+      "from": "cod",
+      "label": "относится к категории",
+      "to": "fish",
+      "type": "belongs_to"
+    },
+    {
+      "from": "shrimp",
+      "label": "относится к категории",
+      "to": "seafood",
+      "type": "belongs_to"
+    },
+    {
+      "from": "egg",
+      "label": "относится к категории",
+      "to": "egg_cat",
+      "type": "belongs_to"
+    },
+    {
+      "from": "milk",
+      "label": "относится к категории",
+      "to": "dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "cream",
+      "label": "относится к категории",
+      "to": "dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "butter",
+      "label": "относится к категории",
+      "to": "dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "sour_cream",
+      "label": "относится к категории",
+      "to": "fermented_dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "yogurt",
+      "label": "относится к категории",
+      "to": "fermented_dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "cheese",
+      "label": "относится к категории",
+      "to": "hard_dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "feta",
+      "label": "относится к категории",
+      "to": "hard_dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "parmesan",
+      "label": "относится к категории",
+      "to": "hard_dairy",
+      "type": "belongs_to"
+    },
+    {
+      "from": "wheat_flour",
+      "label": "относится к категории",
+      "to": "gluten_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "pasta",
+      "label": "относится к категории",
+      "to": "gluten_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "bread",
+      "label": "относится к категории",
+      "to": "gluten_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "oats",
+      "label": "относится к категории",
+      "to": "gluten_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "rice",
+      "label": "относится к категории",
+      "to": "gluten_free_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "buckwheat",
+      "label": "относится к категории",
+      "to": "gluten_free_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "rice_flour",
+      "label": "относится к категории",
+      "to": "gluten_free_grain",
+      "type": "belongs_to"
+    },
+    {
+      "from": "lentils",
+      "label": "относится к категории",
+      "to": "legume",
+      "type": "belongs_to"
+    },
+    {
+      "from": "chickpeas",
+      "label": "относится к категории",
+      "to": "legume",
+      "type": "belongs_to"
+    },
+    {
+      "from": "beans",
+      "label": "относится к категории",
+      "to": "legume",
+      "type": "belongs_to"
+    },
+    {
+      "from": "walnut",
+      "label": "относится к категории",
+      "to": "nut",
+      "type": "belongs_to"
+    },
+    {
+      "from": "almond",
+      "label": "относится к категории",
+      "to": "nut",
+      "type": "belongs_to"
+    },
+    {
+      "from": "sesame",
+      "label": "относится к категории",
+      "to": "nut",
+      "type": "belongs_to"
+    },
+    {
+      "from": "olive_oil",
+      "label": "относится к категории",
+      "to": "oil",
+      "type": "belongs_to"
+    },
+    {
+      "from": "sunflower_oil",
+      "label": "относится к категории",
+      "to": "oil",
+      "type": "belongs_to"
+    },
+    {
+      "from": "coconut_milk",
+      "label": "относится к категории",
+      "to": "oil",
+      "type": "belongs_to"
+    },
+    {
+      "from": "salt",
+      "label": "относится к категории",
+      "to": "spice",
+      "type": "belongs_to"
+    },
+    {
+      "from": "pepper_black",
+      "label": "относится к категории",
+      "to": "spice",
+      "type": "belongs_to"
+    },
+    {
+      "from": "paprika",
+      "label": "относится к категории",
+      "to": "spice",
+      "type": "belongs_to"
+    },
+    {
+      "from": "bay_leaf",
+      "label": "относится к категории",
+      "to": "spice",
+      "type": "belongs_to"
+    },
+    {
+      "from": "cumin",
+      "label": "относится к категории",
+      "to": "spice",
+      "type": "belongs_to"
+    },
+    {
+      "from": "dill",
+      "label": "относится к категории",
+      "to": "herb",
+      "type": "belongs_to"
+    },
+    {
+      "from": "parsley",
+      "label": "относится к категории",
+      "to": "herb",
+      "type": "belongs_to"
+    },
+    {
+      "from": "basil",
+      "label": "относится к категории",
+      "to": "herb",
+      "type": "belongs_to"
+    },
+    {
+      "from": "sugar",
+      "label": "относится к категории",
+      "to": "sweetener",
+      "type": "belongs_to"
+    },
+    {
+      "from": "honey",
+      "label": "относится к категории",
+      "to": "sweetener",
+      "type": "belongs_to"
+    },
+    {
+      "from": "tomato_paste",
+      "label": "относится к категории",
+      "to": "sauce",
+      "type": "belongs_to"
+    },
+    {
+      "from": "soy_sauce",
+      "label": "относится к категории",
+      "to": "sauce",
+      "type": "belongs_to"
+    },
+    {
+      "from": "vinegar",
+      "label": "относится к категории",
+      "to": "sauce",
+      "type": "belongs_to"
+    },
+    {
+      "from": "broth",
+      "label": "относится к категории",
+      "to": "sauce",
+      "type": "belongs_to"
+    },
+    {
+      "from": "water",
+      "label": "относится к категории",
+      "to": "other",
+      "type": "belongs_to"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "beef",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "beet",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "cabbage",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "potato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "tomato_paste",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "ключевой ингредиент",
+      "to": "water",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "специя",
+      "to": "bay_leaf",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "необязательный ингредиент",
+      "to": "sour_cream",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "необязательный ингредиент",
+      "to": "parsley",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "ключевой ингредиент",
+      "to": "potato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "ключевой ингредиент",
+      "to": "cucumber",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "необязательный ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "ключевой ингредиент",
+      "to": "sour_cream",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "olivier",
+      "label": "необязательный ингредиент",
+      "to": "dill",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "buckwheat",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "champignon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "sunflower_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "water",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "omelette",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "omelette",
+      "label": "ключевой ингредиент",
+      "to": "milk",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "omelette",
+      "label": "ключевой ингредиент",
+      "to": "cheese",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "omelette",
+      "label": "ключевой ингредиент",
+      "to": "butter",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "omelette",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "ключевой ингредиент",
+      "to": "tomato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "ключевой ингредиент",
+      "to": "bell_pepper",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "ключевой ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "специя",
+      "to": "paprika",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "специя",
+      "to": "cumin",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "shakshuka",
+      "label": "необязательный ингредиент",
+      "to": "parsley",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "ключевой ингредиент",
+      "to": "pasta",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "ключевой ингредиент",
+      "to": "bacon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "ключевой ингредиент",
+      "to": "parmesan",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "ключевой ингредиент",
+      "to": "pasta",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "ключевой ингредиент",
+      "to": "tomato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "ключевой ингредиент",
+      "to": "tomato_paste",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "ключевой ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "необязательный ингредиент",
+      "to": "basil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "rice",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "porcini",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "butter",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "parmesan",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "ключевой ингредиент",
+      "to": "broth",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "необязательный ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "ключевой ингредиент",
+      "to": "tomato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "ключевой ингредиент",
+      "to": "cucumber",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "ключевой ингредиент",
+      "to": "bell_pepper",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "необязательный ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "ключевой ингредиент",
+      "to": "feta",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "необязательный ингредиент",
+      "to": "lemon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "greek_salad",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "ключевой ингредиент",
+      "to": "chickpeas",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "ключевой ингредиент",
+      "to": "sesame",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "ключевой ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "ключевой ингредиент",
+      "to": "lemon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "специя",
+      "to": "cumin",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "hummus",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "ключевой ингредиент",
+      "to": "lentils",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "ключевой ингредиент",
+      "to": "water",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "специя",
+      "to": "cumin",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "ключевой ингредиент",
+      "to": "salmon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "ключевой ингредиент",
+      "to": "lemon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "необязательный ингредиент",
+      "to": "dill",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "chicken",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "bread",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "milk",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "sunflower_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "ключевой ингредиент",
+      "to": "beef",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "ключевой ингредиент",
+      "to": "tomato_paste",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "ключевой ингредиент",
+      "to": "sunflower_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "ключевой ингредиент",
+      "to": "water",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "специя",
+      "to": "bay_leaf",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "beef_stew",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "eggplant",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "zucchini",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "tomato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "bell_pepper",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "необязательный ингредиент",
+      "to": "basil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "ratatouille",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "ключевой ингредиент",
+      "to": "pumpkin",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "ключевой ингредиент",
+      "to": "cream",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "ключевой ингредиент",
+      "to": "water",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "ключевой ингредиент",
+      "to": "oats",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "ключевой ингредиент",
+      "to": "milk",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "ключевой ингредиент",
+      "to": "butter",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "ключевой ингредиент",
+      "to": "spinach",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "ключевой ингредиент",
+      "to": "banana",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "ключевой ингредиент",
+      "to": "apple",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "ключевой ингредиент",
+      "to": "water",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "необязательный ингредиент",
+      "to": "honey",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "ключевой ингредиент",
+      "to": "beet",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "ключевой ингредиент",
+      "to": "potato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "ключевой ингредиент",
+      "to": "cucumber",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "необязательный ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "ключевой ингредиент",
+      "to": "sunflower_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "специя",
+      "to": "vinegar",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "ключевой ингредиент",
+      "to": "rice",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "ключевой ингредиент",
+      "to": "bell_pepper",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "ключевой ингредиент",
+      "to": "soy_sauce",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "ключевой ингредиент",
+      "to": "sunflower_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "необязательный ингредиент",
+      "to": "sesame",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "ключевой ингредиент",
+      "to": "apple",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "ключевой ингредиент",
+      "to": "wheat_flour",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "ключевой ингредиент",
+      "to": "sugar",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "необязательный ингредиент",
+      "to": "butter",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "turkey",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "zucchini",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "egg",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "необязательный ингредиент",
+      "to": "garlic",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "специя",
+      "to": "pepper_black",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "ключевой ингредиент",
+      "to": "tomato",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "ключевой ингредиент",
+      "to": "basil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "необязательный ингредиент",
+      "to": "onion",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "специя",
+      "to": "vinegar",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "ключевой ингредиент",
+      "to": "cod",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "ключевой ингредиент",
+      "to": "carrot",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "ключевой ингредиент",
+      "to": "zucchini",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "ключевой ингредиент",
+      "to": "lemon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "необязательный ингредиент",
+      "to": "dill",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "ключевой ингредиент",
+      "to": "spinach",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "ключевой ингредиент",
+      "to": "cheese",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "ключевой ингредиент",
+      "to": "walnut",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "ключевой ингредиент",
+      "to": "olive_oil",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "необязательный ингредиент",
+      "to": "lemon",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "специя",
+      "to": "salt",
+      "type": "has_ingredient"
+    },
+    {
+      "from": "borsch",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "borsch",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "borsch",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "olivier",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "olivier",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "olivier",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "buckwheat_mushroom",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "omelette",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "omelette",
+      "label": "требует инвентарь",
+      "to": "grater",
+      "type": "requires"
+    },
+    {
+      "from": "omelette",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "shakshuka",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "shakshuka",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "pasta_carbonara",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "pasta_pomodoro",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "risotto_mushroom",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "greek_salad",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "greek_salad",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "hummus",
+      "label": "требует инвентарь",
+      "to": "blender",
+      "type": "requires"
+    },
+    {
+      "from": "hummus",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "hummus",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "требует инвентарь",
+      "to": "blender",
+      "type": "requires"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "lentil_soup",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "требует инвентарь",
+      "to": "baking_tray",
+      "type": "requires"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "baked_salmon",
+      "label": "требует инвентарь",
+      "to": "oven",
+      "type": "requires"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "требует инвентарь",
+      "to": "blender",
+      "type": "requires"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "chicken_cutlets",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "beef_stew",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "beef_stew",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "beef_stew",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "ratatouille",
+      "label": "требует инвентарь",
+      "to": "baking_tray",
+      "type": "requires"
+    },
+    {
+      "from": "ratatouille",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "ratatouille",
+      "label": "требует инвентарь",
+      "to": "oven",
+      "type": "requires"
+    },
+    {
+      "from": "ratatouille",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "требует инвентарь",
+      "to": "blender",
+      "type": "requires"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "pumpkin_soup",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "oat_pancake",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "требует инвентарь",
+      "to": "blender",
+      "type": "requires"
+    },
+    {
+      "from": "green_smoothie",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "vinaigrette",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "fried_rice_veg",
+      "label": "требует инвентарь",
+      "to": "pot",
+      "type": "requires"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "требует инвентарь",
+      "to": "baking_tray",
+      "type": "requires"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "требует инвентарь",
+      "to": "mixer",
+      "type": "requires"
+    },
+    {
+      "from": "apple_charlotte",
+      "label": "требует инвентарь",
+      "to": "oven",
+      "type": "requires"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "требует инвентарь",
+      "to": "blender",
+      "type": "requires"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "требует инвентарь",
+      "to": "grater",
+      "type": "requires"
+    },
+    {
+      "from": "turkey_cutlets",
+      "label": "требует инвентарь",
+      "to": "pan",
+      "type": "requires"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "tomato_basil_salad",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "cod_steamed",
+      "label": "требует инвентарь",
+      "to": "steamer",
+      "type": "requires"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "требует инвентарь",
+      "to": "bowl",
+      "type": "requires"
+    },
+    {
+      "from": "spinach_cheese_salad",
+      "label": "требует инвентарь",
+      "to": "knife",
+      "type": "requires"
+    },
+    {
+      "from": "vegan",
+      "label": "запрещает категорию",
+      "to": "animal_protein",
+      "type": "forbids"
+    },
+    {
+      "from": "vegan",
+      "label": "запрещает категорию",
+      "to": "dairy",
+      "type": "forbids"
+    },
+    {
+      "from": "vegetarian",
+      "label": "запрещает категорию",
+      "to": "meat",
+      "type": "forbids"
+    },
+    {
+      "from": "vegetarian",
+      "label": "запрещает категорию",
+      "to": "fish",
+      "type": "forbids"
+    },
+    {
+      "from": "vegetarian",
+      "label": "запрещает категорию",
+      "to": "seafood",
+      "type": "forbids"
+    },
+    {
+      "from": "gluten_free",
+      "label": "запрещает категорию",
+      "to": "gluten_grain",
+      "type": "forbids"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает категорию",
+      "to": "grain",
+      "type": "forbids"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает категорию",
+      "to": "legume",
+      "type": "forbids"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает категорию",
+      "to": "sweetener",
+      "type": "forbids"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает категорию",
+      "to": "root_vegetable",
+      "type": "forbids"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает категорию",
+      "to": "fruit",
+      "type": "forbids"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает категорию",
+      "to": "berry",
+      "type": "forbids"
+    },
+    {
+      "from": "lactose_free",
+      "label": "запрещает категорию",
+      "to": "dairy",
+      "type": "forbids"
+    },
+    {
+      "from": "vegan",
+      "label": "запрещает продукт",
+      "to": "honey",
+      "type": "forbids_product"
+    },
+    {
+      "from": "gluten_free",
+      "label": "запрещает продукт",
+      "to": "soy_sauce",
+      "type": "forbids_product"
+    },
+    {
+      "from": "keto",
+      "label": "запрещает продукт",
+      "to": "pumpkin",
+      "type": "forbids_product"
+    },
+    {
+      "from": "sour_cream",
+      "label": "хорошая замена",
+      "to": "yogurt",
+      "type": "substitutes"
+    },
+    {
+      "from": "sour_cream",
+      "label": "хорошая замена",
+      "to": "cream",
+      "type": "substitutes"
+    },
+    {
+      "from": "sour_cream",
+      "label": "допустимая замена",
+      "to": "coconut_milk",
+      "type": "substitutes"
+    },
+    {
+      "from": "yogurt",
+      "label": "хорошая замена",
+      "to": "sour_cream",
+      "type": "substitutes"
+    },
+    {
+      "from": "cream",
+      "label": "допустимая замена",
+      "to": "coconut_milk",
+      "type": "substitutes"
+    },
+    {
+      "from": "cream",
+      "label": "допустимая замена",
+      "to": "milk",
+      "type": "substitutes"
+    },
+    {
+      "from": "milk",
+      "label": "вынужденная замена",
+      "to": "water",
+      "type": "substitutes"
+    },
+    {
+      "from": "milk",
+      "label": "хорошая замена",
+      "to": "coconut_milk",
+      "type": "substitutes"
+    },
+    {
+      "from": "butter",
+      "label": "хорошая замена",
+      "to": "olive_oil",
+      "type": "substitutes"
+    },
+    {
+      "from": "butter",
+      "label": "допустимая замена",
+      "to": "sunflower_oil",
+      "type": "substitutes"
+    },
+    {
+      "from": "olive_oil",
+      "label": "хорошая замена",
+      "to": "sunflower_oil",
+      "type": "substitutes"
+    },
+    {
+      "from": "sunflower_oil",
+      "label": "равноценная замена",
+      "to": "olive_oil",
+      "type": "substitutes"
+    },
+    {
+      "from": "beef",
+      "label": "хорошая замена",
+      "to": "pork",
+      "type": "substitutes"
+    },
+    {
+      "from": "pork",
+      "label": "хорошая замена",
+      "to": "beef",
+      "type": "substitutes"
+    },
+    {
+      "from": "chicken",
+      "label": "равноценная замена",
+      "to": "turkey",
+      "type": "substitutes"
+    },
+    {
+      "from": "turkey",
+      "label": "равноценная замена",
+      "to": "chicken",
+      "type": "substitutes"
+    },
+    {
+      "from": "cod",
+      "label": "хорошая замена",
+      "to": "salmon",
+      "type": "substitutes"
+    },
+    {
+      "from": "salmon",
+      "label": "допустимая замена",
+      "to": "cod",
+      "type": "substitutes"
+    },
+    {
+      "from": "wheat_flour",
+      "label": "допустимая замена",
+      "to": "rice_flour",
+      "type": "substitutes"
+    },
+    {
+      "from": "wheat_flour",
+      "label": "допустимая замена",
+      "to": "oats",
+      "type": "substitutes"
+    },
+    {
+      "from": "pasta",
+      "label": "допустимая замена",
+      "to": "rice",
+      "type": "substitutes"
+    },
+    {
+      "from": "sugar",
+      "label": "хорошая замена",
+      "to": "honey",
+      "type": "substitutes"
+    },
+    {
+      "from": "honey",
+      "label": "хорошая замена",
+      "to": "sugar",
+      "type": "substitutes"
+    },
+    {
+      "from": "lemon",
+      "label": "допустимая замена",
+      "to": "vinegar",
+      "type": "substitutes"
+    },
+    {
+      "from": "vinegar",
+      "label": "хорошая замена",
+      "to": "lemon",
+      "type": "substitutes"
+    },
+    {
+      "from": "cheese",
+      "label": "хорошая замена",
+      "to": "feta",
+      "type": "substitutes"
+    },
+    {
+      "from": "parmesan",
+      "label": "допустимая замена",
+      "to": "cheese",
+      "type": "substitutes"
+    },
+    {
+      "from": "feta",
+      "label": "допустимая замена",
+      "to": "cheese",
+      "type": "substitutes"
+    },
+    {
+      "from": "egg",
+      "label": "допустимая замена",
+      "to": "banana",
+      "type": "substitutes"
+    },
+    {
+      "from": "champignon",
+      "label": "равноценная замена",
+      "to": "porcini",
+      "type": "substitutes"
+    },
+    {
+      "from": "porcini",
+      "label": "допустимая замена",
+      "to": "champignon",
+      "type": "substitutes"
+    },
+    {
+      "from": "broth",
+      "label": "допустимая замена",
+      "to": "water",
+      "type": "substitutes"
+    },
+    {
+      "from": "zucchini",
+      "label": "хорошая замена",
+      "to": "eggplant",
+      "type": "substitutes"
+    },
+    {
+      "from": "basil",
+      "label": "допустимая замена",
+      "to": "parsley",
+      "type": "substitutes"
+    },
+    {
+      "from": "dill",
+      "label": "хорошая замена",
+      "to": "parsley",
+      "type": "substitutes"
+    },
+    {
+      "from": "lentils",
+      "label": "допустимая замена",
+      "to": "chickpeas",
+      "type": "substitutes"
+    },
+    {
+      "from": "bell_pepper",
+      "label": "допустимая замена",
+      "to": "tomato",
+      "type": "substitutes"
+    },
+    {
+      "from": "milk",
+      "label": "молоко и рыба плохо сочетаются по вкусу и тяжелы для совместного переваривания",
+      "to": "cod",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "milk",
+      "label": "молоко и рыба плохо сочетаются по вкусу и тяжелы для совместного переваривания",
+      "to": "salmon",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "milk",
+      "label": "молоко в сочетании со свежими огурцами вызывает брожение",
+      "to": "cucumber",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "cheese",
+      "label": "сыр перебивает вкус красной рыбы",
+      "to": "salmon",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "parmesan",
+      "label": "в итальянской традиции сыр не подают к морепродуктам",
+      "to": "shrimp",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "milk",
+      "label": "кислота томатов створаживает молоко",
+      "to": "tomato",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "honey",
+      "label": "мед при нагревании свыше 60 градусов теряет полезные свойства",
+      "to": "broth",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "strawberry",
+      "label": "конфликт сладкого и остро-пряного вкуса",
+      "to": "garlic",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "banana",
+      "label": "сочетание сладкого фрукта и красного мяса не образует вкусового баланса",
+      "to": "beef",
+      "type": "incompatible_with"
+    },
+    {
+      "from": "vinegar",
+      "label": "уксус створаживает молоко",
+      "to": "milk",
+      "type": "incompatible_with"
+    }
+  ],
+  "node_count": 142,
+  "nodes": [
+    {
+      "id": "food",
+      "label": "Продукты питания",
+      "type": "category"
+    },
+    {
+      "id": "vegetable",
+      "label": "Овощи",
+      "type": "category"
+    },
+    {
+      "id": "root_vegetable",
+      "label": "Корнеплоды",
+      "type": "category"
+    },
+    {
+      "id": "leafy",
+      "label": "Листовые овощи",
+      "type": "category"
+    },
+    {
+      "id": "nightshade",
+      "label": "Пасленовые",
+      "type": "category"
+    },
+    {
+      "id": "allium",
+      "label": "Луковые",
+      "type": "category"
+    },
+    {
+      "id": "squash",
+      "label": "Тыквенные",
+      "type": "category"
+    },
+    {
+      "id": "fruit",
+      "label": "Фрукты",
+      "type": "category"
+    },
+    {
+      "id": "berry",
+      "label": "Ягоды",
+      "type": "category"
+    },
+    {
+      "id": "mushroom",
+      "label": "Грибы",
+      "type": "category"
+    },
+    {
+      "id": "animal_protein",
+      "label": "Животный белок",
+      "type": "category"
+    },
+    {
+      "id": "meat",
+      "label": "Мясо",
+      "type": "category"
+    },
+    {
+      "id": "poultry",
+      "label": "Птица",
+      "type": "category"
+    },
+    {
+      "id": "red_meat",
+      "label": "Красное мясо",
+      "type": "category"
+    },
+    {
+      "id": "fish",
+      "label": "Рыба",
+      "type": "category"
+    },
+    {
+      "id": "seafood",
+      "label": "Морепродукты",
+      "type": "category"
+    },
+    {
+      "id": "egg_cat",
+      "label": "Яйца",
+      "type": "category"
+    },
+    {
+      "id": "dairy",
+      "label": "Молочные продукты",
+      "type": "category"
+    },
+    {
+      "id": "hard_dairy",
+      "label": "Сыры",
+      "type": "category"
+    },
+    {
+      "id": "fermented_dairy",
+      "label": "Кисломолочные продукты",
+      "type": "category"
+    },
+    {
+      "id": "grain",
+      "label": "Зерновые и крупы",
+      "type": "category"
+    },
+    {
+      "id": "gluten_grain",
+      "label": "Глютеносодержащие злаки",
+      "type": "category"
+    },
+    {
+      "id": "gluten_free_grain",
+      "label": "Безглютеновые крупы",
+      "type": "category"
+    },
+    {
+      "id": "legume",
+      "label": "Бобовые",
+      "type": "category"
+    },
+    {
+      "id": "nut",
+      "label": "Орехи и семена",
+      "type": "category"
+    },
+    {
+      "id": "oil",
+      "label": "Растительные масла",
+      "type": "category"
+    },
+    {
+      "id": "spice",
+      "label": "Специи и пряности",
+      "type": "category"
+    },
+    {
+      "id": "herb",
+      "label": "Свежая зелень",
+      "type": "category"
+    },
+    {
+      "id": "sweetener",
+      "label": "Сладкое",
+      "type": "category"
+    },
+    {
+      "id": "sauce",
+      "label": "Соусы и концентраты",
+      "type": "category"
+    },
+    {
+      "id": "other",
+      "label": "Прочее",
+      "type": "category"
+    },
+    {
+      "id": "potato",
+      "label": "Картофель",
+      "type": "product"
+    },
+    {
+      "id": "carrot",
+      "label": "Морковь",
+      "type": "product"
+    },
+    {
+      "id": "beet",
+      "label": "Свекла",
+      "type": "product"
+    },
+    {
+      "id": "radish",
+      "label": "Редис",
+      "type": "product"
+    },
+    {
+      "id": "cabbage",
+      "label": "Капуста белокочанная",
+      "type": "product"
+    },
+    {
+      "id": "spinach",
+      "label": "Шпинат",
+      "type": "product"
+    },
+    {
+      "id": "lettuce",
+      "label": "Салат листовой",
+      "type": "product"
+    },
+    {
+      "id": "tomato",
+      "label": "Помидоры",
+      "type": "product"
+    },
+    {
+      "id": "bell_pepper",
+      "label": "Перец болгарский",
+      "type": "product"
+    },
+    {
+      "id": "eggplant",
+      "label": "Баклажан",
+      "type": "product"
+    },
+    {
+      "id": "onion",
+      "label": "Лук репчатый",
+      "type": "product"
+    },
+    {
+      "id": "garlic",
+      "label": "Чеснок",
+      "type": "product"
+    },
+    {
+      "id": "zucchini",
+      "label": "Кабачок",
+      "type": "product"
+    },
+    {
+      "id": "pumpkin",
+      "label": "Тыква",
+      "type": "product"
+    },
+    {
+      "id": "cucumber",
+      "label": "Огурцы",
+      "type": "product"
+    },
+    {
+      "id": "apple",
+      "label": "Яблоки",
+      "type": "product"
+    },
+    {
+      "id": "lemon",
+      "label": "Лимон",
+      "type": "product"
+    },
+    {
+      "id": "banana",
+      "label": "Банан",
+      "type": "product"
+    },
+    {
+      "id": "strawberry",
+      "label": "Земляника садовая",
+      "type": "product"
+    },
+    {
+      "id": "champignon",
+      "label": "Шампиньоны",
+      "type": "product"
+    },
+    {
+      "id": "porcini",
+      "label": "Белые грибы",
+      "type": "product"
+    },
+    {
+      "id": "beef",
+      "label": "Говядина",
+      "type": "product"
+    },
+    {
+      "id": "pork",
+      "label": "Свинина",
+      "type": "product"
+    },
+    {
+      "id": "chicken",
+      "label": "Курица",
+      "type": "product"
+    },
+    {
+      "id": "turkey",
+      "label": "Индейка",
+      "type": "product"
+    },
+    {
+      "id": "bacon",
+      "label": "Бекон",
+      "type": "product"
+    },
+    {
+      "id": "salmon",
+      "label": "Лосось",
+      "type": "product"
+    },
+    {
+      "id": "cod",
+      "label": "Треска",
+      "type": "product"
+    },
+    {
+      "id": "shrimp",
+      "label": "Креветки",
+      "type": "product"
+    },
+    {
+      "id": "egg",
+      "label": "Яйцо куриное",
+      "type": "product"
+    },
+    {
+      "id": "milk",
+      "label": "Молоко",
+      "type": "product"
+    },
+    {
+      "id": "cream",
+      "label": "Сливки 20 процентов",
+      "type": "product"
+    },
+    {
+      "id": "butter",
+      "label": "Масло сливочное",
+      "type": "product"
+    },
+    {
+      "id": "sour_cream",
+      "label": "Сметана",
+      "type": "product"
+    },
+    {
+      "id": "yogurt",
+      "label": "Йогурт натуральный",
+      "type": "product"
+    },
+    {
+      "id": "cheese",
+      "label": "Сыр твердый",
+      "type": "product"
+    },
+    {
+      "id": "feta",
+      "label": "Сыр фета",
+      "type": "product"
+    },
+    {
+      "id": "parmesan",
+      "label": "Пармезан",
+      "type": "product"
+    },
+    {
+      "id": "wheat_flour",
+      "label": "Мука пшеничная",
+      "type": "product"
+    },
+    {
+      "id": "pasta",
+      "label": "Макароны",
+      "type": "product"
+    },
+    {
+      "id": "bread",
+      "label": "Хлеб",
+      "type": "product"
+    },
+    {
+      "id": "oats",
+      "label": "Овсяные хлопья",
+      "type": "product"
+    },
+    {
+      "id": "rice",
+      "label": "Рис",
+      "type": "product"
+    },
+    {
+      "id": "buckwheat",
+      "label": "Крупа гречневая",
+      "type": "product"
+    },
+    {
+      "id": "rice_flour",
+      "label": "Мука рисовая",
+      "type": "product"
+    },
+    {
+      "id": "lentils",
+      "label": "Чечевица красная",
+      "type": "product"
+    },
+    {
+      "id": "chickpeas",
+      "label": "Нут",
+      "type": "product"
+    },
+    {
+      "id": "beans",
+      "label": "Фасоль",
+      "type": "product"
+    },
+    {
+      "id": "walnut",
+      "label": "Грецкий орех",
+      "type": "product"
+    },
+    {
+      "id": "almond",
+      "label": "Миндаль",
+      "type": "product"
+    },
+    {
+      "id": "sesame",
+      "label": "Кунжут",
+      "type": "product"
+    },
+    {
+      "id": "olive_oil",
+      "label": "Масло оливковое",
+      "type": "product"
+    },
+    {
+      "id": "sunflower_oil",
+      "label": "Масло подсолнечное",
+      "type": "product"
+    },
+    {
+      "id": "coconut_milk",
+      "label": "Молоко кокосовое",
+      "type": "product"
+    },
+    {
+      "id": "salt",
+      "label": "Соль",
+      "type": "product"
+    },
+    {
+      "id": "pepper_black",
+      "label": "Перец черный",
+      "type": "product"
+    },
+    {
+      "id": "paprika",
+      "label": "Паприка",
+      "type": "product"
+    },
+    {
+      "id": "bay_leaf",
+      "label": "Лавровый лист",
+      "type": "product"
+    },
+    {
+      "id": "cumin",
+      "label": "Зира",
+      "type": "product"
+    },
+    {
+      "id": "dill",
+      "label": "Укроп",
+      "type": "product"
+    },
+    {
+      "id": "parsley",
+      "label": "Петрушка",
+      "type": "product"
+    },
+    {
+      "id": "basil",
+      "label": "Базилик",
+      "type": "product"
+    },
+    {
+      "id": "sugar",
+      "label": "Сахар",
+      "type": "product"
+    },
+    {
+      "id": "honey",
+      "label": "Мед натуральный",
+      "type": "product"
+    },
+    {
+      "id": "tomato_paste",
+      "label": "Томатная паста",
+      "type": "product"
+    },
+    {
+      "id": "soy_sauce",
+      "label": "Соевый соус",
+      "type": "product"
+    },
+    {
+      "id": "vinegar",
+      "label": "Уксус столовый",
+      "type": "product"
+    },
+    {
+      "id": "broth",
+      "label": "Бульон",
+      "type": "product"
+    },
+    {
+      "id": "water",
+      "label": "Вода",
+      "type": "product"
+    },
+    {
+      "id": "borsch",
+      "label": "Борщ",
+      "type": "recipe"
+    },
+    {
+      "id": "olivier",
+      "label": "Салат Оливье",
+      "type": "recipe"
+    },
+    {
+      "id": "buckwheat_mushroom",
+      "label": "Гречневая каша с грибами",
+      "type": "recipe"
+    },
+    {
+      "id": "omelette",
+      "label": "Омлет с сыром",
+      "type": "recipe"
+    },
+    {
+      "id": "shakshuka",
+      "label": "Шакшука",
+      "type": "recipe"
+    },
+    {
+      "id": "pasta_carbonara",
+      "label": "Паста карбонара",
+      "type": "recipe"
+    },
+    {
+      "id": "pasta_pomodoro",
+      "label": "Паста с томатным соусом",
+      "type": "recipe"
+    },
+    {
+      "id": "risotto_mushroom",
+      "label": "Ризотто с белыми грибами",
+      "type": "recipe"
+    },
+    {
+      "id": "greek_salad",
+      "label": "Греческий салат",
+      "type": "recipe"
+    },
+    {
+      "id": "hummus",
+      "label": "Хумус",
+      "type": "recipe"
+    },
+    {
+      "id": "lentil_soup",
+      "label": "Суп-пюре из красной чечевицы",
+      "type": "recipe"
+    },
+    {
+      "id": "baked_salmon",
+      "label": "Лосось, запеченный с лимоном",
+      "type": "recipe"
+    },
+    {
+      "id": "chicken_cutlets",
+      "label": "Котлеты из курицы",
+      "type": "recipe"
+    },
+    {
+      "id": "beef_stew",
+      "label": "Говядина, тушеная с овощами",
+      "type": "recipe"
+    },
+    {
+      "id": "ratatouille",
+      "label": "Рататуй",
+      "type": "recipe"
+    },
+    {
+      "id": "pumpkin_soup",
+      "label": "Крем-суп из тыквы",
+      "type": "recipe"
+    },
+    {
+      "id": "oat_pancake",
+      "label": "Овсяноблин",
+      "type": "recipe"
+    },
+    {
+      "id": "green_smoothie",
+      "label": "Зеленый смузи",
+      "type": "recipe"
+    },
+    {
+      "id": "vinaigrette",
+      "label": "Винегрет",
+      "type": "recipe"
+    },
+    {
+      "id": "fried_rice_veg",
+      "label": "Рис с овощами по-азиатски",
+      "type": "recipe"
+    },
+    {
+      "id": "apple_charlotte",
+      "label": "Шарлотка с яблоками",
+      "type": "recipe"
+    },
+    {
+      "id": "turkey_cutlets",
+      "label": "Котлеты из индейки с кабачком",
+      "type": "recipe"
+    },
+    {
+      "id": "tomato_basil_salad",
+      "label": "Салат из помидоров с базиликом",
+      "type": "recipe"
+    },
+    {
+      "id": "cod_steamed",
+      "label": "Треска на пару с овощами",
+      "type": "recipe"
+    },
+    {
+      "id": "spinach_cheese_salad",
+      "label": "Салат со шпинатом, сыром и орехом",
+      "type": "recipe"
+    },
+    {
+      "id": "stove",
+      "label": "Плита",
+      "type": "equipment"
+    },
+    {
+      "id": "oven",
+      "label": "Духовка",
+      "type": "equipment"
+    },
+    {
+      "id": "pan",
+      "label": "Сковорода",
+      "type": "equipment"
+    },
+    {
+      "id": "pot",
+      "label": "Кастрюля",
+      "type": "equipment"
+    },
+    {
+      "id": "baking_tray",
+      "label": "Противень",
+      "type": "equipment"
+    },
+    {
+      "id": "steamer",
+      "label": "Пароварка",
+      "type": "equipment"
+    },
+    {
+      "id": "blender",
+      "label": "Блендер",
+      "type": "equipment"
+    },
+    {
+      "id": "mixer",
+      "label": "Миксер",
+      "type": "equipment"
+    },
+    {
+      "id": "grater",
+      "label": "Терка",
+      "type": "equipment"
+    },
+    {
+      "id": "knife",
+      "label": "Нож",
+      "type": "equipment"
+    },
+    {
+      "id": "bowl",
+      "label": "Салатник",
+      "type": "equipment"
+    },
+    {
+      "id": "vegan",
+      "label": "Веганская",
+      "type": "diet"
+    },
+    {
+      "id": "vegetarian",
+      "label": "Вегетарианская",
+      "type": "diet"
+    },
+    {
+      "id": "gluten_free",
+      "label": "Безглютеновая",
+      "type": "diet"
+    },
+    {
+      "id": "keto",
+      "label": "Кетогенная",
+      "type": "diet"
+    },
+    {
+      "id": "lactose_free",
+      "label": "Безлактозная",
+      "type": "diet"
+    },
+    {
+      "id": "low_calorie",
+      "label": "Низкокалорийная",
+      "type": "diet"
+    }
+  ],
+  "ok": true
+}

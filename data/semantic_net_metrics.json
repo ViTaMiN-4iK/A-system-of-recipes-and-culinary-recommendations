@@ -1,0 +1,99 @@
+{
+  "nodes": 142,
+  "edges": 426,
+  "node_kinds": {
+    "category": 31,
+    "product": 69,
+    "recipe": 25,
+    "equipment": 11,
+    "diet": 6
+  },
+  "edge_kinds": {
+    "is_a": 30,
+    "belongs_to": 69,
+    "substitutes": 37,
+    "incompatible_with": 10,
+    "has_ingredient": 193,
+    "requires": 71,
+    "forbids": 13,
+    "forbids_product": 3
+  },
+  "density": 0.02127659574468085,
+  "mean_degree": 6.0,
+  "components": 3,
+  "largest_component": 140,
+  "top_nodes": [
+    {
+      "id": "salt",
+      "label": "Соль",
+      "kind": "product",
+      "degree": 23
+    },
+    {
+      "id": "olive_oil",
+      "label": "Масло оливковое",
+      "kind": "product",
+      "degree": 18
+    },
+    {
+      "id": "knife",
+      "label": "Нож",
+      "kind": "equipment",
+      "degree": 18
+    },
+    {
+      "id": "onion",
+      "label": "Лук репчатый",
+      "kind": "product",
+      "degree": 16
+    },
+    {
+      "id": "borsch",
+      "label": "Борщ",
+      "kind": "recipe",
+      "degree": 16
+    },
+    {
+      "id": "food",
+      "label": "Продукты питания",
+      "kind": "category",
+      "degree": 14
+    },
+    {
+      "id": "pan",
+      "label": "Сковорода",
+      "kind": "equipment",
+      "degree": 14
+    },
+    {
+      "id": "garlic",
+      "label": "Чеснок",
+      "kind": "product",
+      "degree": 13
+    },
+    {
+      "id": "beef_stew",
+      "label": "Говядина, тушеная с овощами",
+      "kind": "recipe",
+      "degree": 13
+    },
+    {
+      "id": "ratatouille",
+      "label": "Рататуй",
+      "kind": "recipe",
+      "degree": 13
+    },
+    {
+      "id": "milk",
+      "label": "Молоко",
+      "kind": "product",
+      "degree": 12
+    },
+    {
+      "id": "pepper_black",
+      "label": "Перец черный",
+      "kind": "product",
+      "degree": 12
+    }
+  ]
+}

@@ -1,0 +1,2233 @@
+{
+  "categories": [
+    {
+      "id": "food",
+      "name": "Продукты питания",
+      "parent": "root"
+    },
+    {
+      "id": "vegetable",
+      "name": "Овощи",
+      "parent": "food"
+    },
+    {
+      "id": "root_vegetable",
+      "name": "Корнеплоды",
+      "parent": "vegetable"
+    },
+    {
+      "id": "leafy",
+      "name": "Листовые овощи",
+      "parent": "vegetable"
+    },
+    {
+      "id": "nightshade",
+      "name": "Пасленовые",
+      "parent": "vegetable"
+    },
+    {
+      "id": "allium",
+      "name": "Луковые",
+      "parent": "vegetable"
+    },
+    {
+      "id": "squash",
+      "name": "Тыквенные",
+      "parent": "vegetable"
+    },
+    {
+      "id": "fruit",
+      "name": "Фрукты",
+      "parent": "food"
+    },
+    {
+      "id": "berry",
+      "name": "Ягоды",
+      "parent": "food"
+    },
+    {
+      "id": "mushroom",
+      "name": "Грибы",
+      "parent": "food"
+    },
+    {
+      "id": "animal_protein",
+      "name": "Животный белок",
+      "parent": "food"
+    },
+    {
+      "id": "meat",
+      "name": "Мясо",
+      "parent": "animal_protein"
+    },
+    {
+      "id": "poultry",
+      "name": "Птица",
+      "parent": "meat"
+    },
+    {
+      "id": "red_meat",
+      "name": "Красное мясо",
+      "parent": "meat"
+    },
+    {
+      "id": "fish",
+      "name": "Рыба",
+      "parent": "animal_protein"
+    },
+    {
+      "id": "seafood",
+      "name": "Морепродукты",
+      "parent": "animal_protein"
+    },
+    {
+      "id": "egg_cat",
+      "name": "Яйца",
+      "parent": "animal_protein"
+    },
+    {
+      "id": "dairy",
+      "name": "Молочные продукты",
+      "parent": "food"
+    },
+    {
+      "id": "hard_dairy",
+      "name": "Сыры",
+      "parent": "dairy"
+    },
+    {
+      "id": "fermented_dairy",
+      "name": "Кисломолочные продукты",
+      "parent": "dairy"
+    },
+    {
+      "id": "grain",
+      "name": "Зерновые и крупы",
+      "parent": "food"
+    },
+    {
+      "id": "gluten_grain",
+      "name": "Глютеносодержащие злаки",
+      "parent": "grain"
+    },
+    {
+      "id": "gluten_free_grain",
+      "name": "Безглютеновые крупы",
+      "parent": "grain"
+    },
+    {
+      "id": "legume",
+      "name": "Бобовые",
+      "parent": "food"
+    },
+    {
+      "id": "nut",
+      "name": "Орехи и семена",
+      "parent": "food"
+    },
+    {
+      "id": "oil",
+      "name": "Растительные масла",
+      "parent": "food"
+    },
+    {
+      "id": "spice",
+      "name": "Специи и пряности",
+      "parent": "food"
+    },
+    {
+      "id": "herb",
+      "name": "Свежая зелень",
+      "parent": "spice"
+    },
+    {
+      "id": "sweetener",
+      "name": "Сладкое",
+      "parent": "food"
+    },
+    {
+      "id": "sauce",
+      "name": "Соусы и концентраты",
+      "parent": "food"
+    },
+    {
+      "id": "other",
+      "name": "Прочее",
+      "parent": "food"
+    }
+  ],
+  "diets": [
+    {
+      "forbids_categories": [
+        "animal_protein",
+        "dairy"
+      ],
+      "forbids_products": [
+        "honey"
+      ],
+      "id": "vegan",
+      "name": "Веганская"
+    },
+    {
+      "forbids_categories": [
+        "meat",
+        "fish",
+        "seafood"
+      ],
+      "forbids_products": [],
+      "id": "vegetarian",
+      "name": "Вегетарианская"
+    },
+    {
+      "forbids_categories": [
+        "gluten_grain"
+      ],
+      "forbids_products": [
+        "soy_sauce"
+      ],
+      "id": "gluten_free",
+      "name": "Безглютеновая"
+    },
+    {
+      "forbids_categories": [
+        "grain",
+        "legume",
+        "sweetener",
+        "root_vegetable",
+        "fruit",
+        "berry"
+      ],
+      "forbids_products": [
+        "pumpkin"
+      ],
+      "id": "keto",
+      "name": "Кетогенная"
+    },
+    {
+      "forbids_categories": [
+        "dairy"
+      ],
+      "forbids_products": [],
+      "id": "lactose_free",
+      "name": "Безлактозная"
+    },
+    {
+      "forbids_categories": [],
+      "forbids_products": [],
+      "id": "low_calorie",
+      "name": "Низкокалорийная"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "stove",
+      "name": "Плита"
+    },
+    {
+      "id": "oven",
+      "name": "Духовка"
+    },
+    {
+      "id": "pan",
+      "name": "Сковорода"
+    },
+    {
+      "id": "pot",
+      "name": "Кастрюля"
+    },
+    {
+      "id": "baking_tray",
+      "name": "Противень"
+    },
+    {
+      "id": "steamer",
+      "name": "Пароварка"
+    },
+    {
+      "id": "blender",
+      "name": "Блендер"
+    },
+    {
+      "id": "mixer",
+      "name": "Миксер"
+    },
+    {
+      "id": "grater",
+      "name": "Терка"
+    },
+    {
+      "id": "knife",
+      "name": "Нож"
+    },
+    {
+      "id": "bowl",
+      "name": "Салатник"
+    }
+  ],
+  "ingredients": [
+    {
+      "product": "beef",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "beet",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "cabbage",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "potato",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "tomato_paste",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "water",
+      "recipe": "borsch",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "borsch",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "borsch",
+      "role": "spice"
+    },
+    {
+      "product": "bay_leaf",
+      "recipe": "borsch",
+      "role": "spice"
+    },
+    {
+      "product": "sour_cream",
+      "recipe": "borsch",
+      "role": "optional"
+    },
+    {
+      "product": "parsley",
+      "recipe": "borsch",
+      "role": "optional"
+    },
+    {
+      "product": "potato",
+      "recipe": "olivier",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "olivier",
+      "role": "key"
+    },
+    {
+      "product": "egg",
+      "recipe": "olivier",
+      "role": "key"
+    },
+    {
+      "product": "cucumber",
+      "recipe": "olivier",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "olivier",
+      "role": "optional"
+    },
+    {
+      "product": "sour_cream",
+      "recipe": "olivier",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "olivier",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "olivier",
+      "role": "spice"
+    },
+    {
+      "product": "dill",
+      "recipe": "olivier",
+      "role": "optional"
+    },
+    {
+      "product": "buckwheat",
+      "recipe": "buckwheat_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "champignon",
+      "recipe": "buckwheat_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "buckwheat_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "sunflower_oil",
+      "recipe": "buckwheat_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "water",
+      "recipe": "buckwheat_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "buckwheat_mushroom",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "buckwheat_mushroom",
+      "role": "spice"
+    },
+    {
+      "product": "egg",
+      "recipe": "omelette",
+      "role": "key"
+    },
+    {
+      "product": "milk",
+      "recipe": "omelette",
+      "role": "key"
+    },
+    {
+      "product": "cheese",
+      "recipe": "omelette",
+      "role": "key"
+    },
+    {
+      "product": "butter",
+      "recipe": "omelette",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "omelette",
+      "role": "spice"
+    },
+    {
+      "product": "egg",
+      "recipe": "shakshuka",
+      "role": "key"
+    },
+    {
+      "product": "tomato",
+      "recipe": "shakshuka",
+      "role": "key"
+    },
+    {
+      "product": "bell_pepper",
+      "recipe": "shakshuka",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "shakshuka",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "shakshuka",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "shakshuka",
+      "role": "key"
+    },
+    {
+      "product": "paprika",
+      "recipe": "shakshuka",
+      "role": "spice"
+    },
+    {
+      "product": "cumin",
+      "recipe": "shakshuka",
+      "role": "spice"
+    },
+    {
+      "product": "salt",
+      "recipe": "shakshuka",
+      "role": "spice"
+    },
+    {
+      "product": "parsley",
+      "recipe": "shakshuka",
+      "role": "optional"
+    },
+    {
+      "product": "pasta",
+      "recipe": "pasta_carbonara",
+      "role": "key"
+    },
+    {
+      "product": "bacon",
+      "recipe": "pasta_carbonara",
+      "role": "key"
+    },
+    {
+      "product": "egg",
+      "recipe": "pasta_carbonara",
+      "role": "key"
+    },
+    {
+      "product": "parmesan",
+      "recipe": "pasta_carbonara",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "pasta_carbonara",
+      "role": "optional"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "pasta_carbonara",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "pasta_carbonara",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "pasta_carbonara",
+      "role": "spice"
+    },
+    {
+      "product": "pasta",
+      "recipe": "pasta_pomodoro",
+      "role": "key"
+    },
+    {
+      "product": "tomato",
+      "recipe": "pasta_pomodoro",
+      "role": "key"
+    },
+    {
+      "product": "tomato_paste",
+      "recipe": "pasta_pomodoro",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "pasta_pomodoro",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "pasta_pomodoro",
+      "role": "key"
+    },
+    {
+      "product": "basil",
+      "recipe": "pasta_pomodoro",
+      "role": "optional"
+    },
+    {
+      "product": "salt",
+      "recipe": "pasta_pomodoro",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "pasta_pomodoro",
+      "role": "spice"
+    },
+    {
+      "product": "rice",
+      "recipe": "risotto_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "porcini",
+      "recipe": "risotto_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "risotto_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "butter",
+      "recipe": "risotto_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "parmesan",
+      "recipe": "risotto_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "broth",
+      "recipe": "risotto_mushroom",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "risotto_mushroom",
+      "role": "optional"
+    },
+    {
+      "product": "salt",
+      "recipe": "risotto_mushroom",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "risotto_mushroom",
+      "role": "spice"
+    },
+    {
+      "product": "tomato",
+      "recipe": "greek_salad",
+      "role": "key"
+    },
+    {
+      "product": "cucumber",
+      "recipe": "greek_salad",
+      "role": "key"
+    },
+    {
+      "product": "bell_pepper",
+      "recipe": "greek_salad",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "greek_salad",
+      "role": "optional"
+    },
+    {
+      "product": "feta",
+      "recipe": "greek_salad",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "greek_salad",
+      "role": "key"
+    },
+    {
+      "product": "lemon",
+      "recipe": "greek_salad",
+      "role": "optional"
+    },
+    {
+      "product": "salt",
+      "recipe": "greek_salad",
+      "role": "spice"
+    },
+    {
+      "product": "chickpeas",
+      "recipe": "hummus",
+      "role": "key"
+    },
+    {
+      "product": "sesame",
+      "recipe": "hummus",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "hummus",
+      "role": "key"
+    },
+    {
+      "product": "lemon",
+      "recipe": "hummus",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "hummus",
+      "role": "key"
+    },
+    {
+      "product": "cumin",
+      "recipe": "hummus",
+      "role": "spice"
+    },
+    {
+      "product": "salt",
+      "recipe": "hummus",
+      "role": "spice"
+    },
+    {
+      "product": "lentils",
+      "recipe": "lentil_soup",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "lentil_soup",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "lentil_soup",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "lentil_soup",
+      "role": "optional"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "lentil_soup",
+      "role": "key"
+    },
+    {
+      "product": "water",
+      "recipe": "lentil_soup",
+      "role": "key"
+    },
+    {
+      "product": "cumin",
+      "recipe": "lentil_soup",
+      "role": "spice"
+    },
+    {
+      "product": "salt",
+      "recipe": "lentil_soup",
+      "role": "spice"
+    },
+    {
+      "product": "salmon",
+      "recipe": "baked_salmon",
+      "role": "key"
+    },
+    {
+      "product": "lemon",
+      "recipe": "baked_salmon",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "baked_salmon",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "baked_salmon",
+      "role": "optional"
+    },
+    {
+      "product": "salt",
+      "recipe": "baked_salmon",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "baked_salmon",
+      "role": "spice"
+    },
+    {
+      "product": "dill",
+      "recipe": "baked_salmon",
+      "role": "optional"
+    },
+    {
+      "product": "chicken",
+      "recipe": "chicken_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "chicken_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "egg",
+      "recipe": "chicken_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "bread",
+      "recipe": "chicken_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "milk",
+      "recipe": "chicken_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "sunflower_oil",
+      "recipe": "chicken_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "chicken_cutlets",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "chicken_cutlets",
+      "role": "spice"
+    },
+    {
+      "product": "beef",
+      "recipe": "beef_stew",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "beef_stew",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "beef_stew",
+      "role": "key"
+    },
+    {
+      "product": "tomato_paste",
+      "recipe": "beef_stew",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "beef_stew",
+      "role": "optional"
+    },
+    {
+      "product": "sunflower_oil",
+      "recipe": "beef_stew",
+      "role": "key"
+    },
+    {
+      "product": "water",
+      "recipe": "beef_stew",
+      "role": "key"
+    },
+    {
+      "product": "bay_leaf",
+      "recipe": "beef_stew",
+      "role": "spice"
+    },
+    {
+      "product": "salt",
+      "recipe": "beef_stew",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "beef_stew",
+      "role": "spice"
+    },
+    {
+      "product": "eggplant",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "zucchini",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "tomato",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "bell_pepper",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "ratatouille",
+      "role": "key"
+    },
+    {
+      "product": "basil",
+      "recipe": "ratatouille",
+      "role": "optional"
+    },
+    {
+      "product": "salt",
+      "recipe": "ratatouille",
+      "role": "spice"
+    },
+    {
+      "product": "pumpkin",
+      "recipe": "pumpkin_soup",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "pumpkin_soup",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "pumpkin_soup",
+      "role": "key"
+    },
+    {
+      "product": "cream",
+      "recipe": "pumpkin_soup",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "pumpkin_soup",
+      "role": "optional"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "pumpkin_soup",
+      "role": "key"
+    },
+    {
+      "product": "water",
+      "recipe": "pumpkin_soup",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "pumpkin_soup",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "pumpkin_soup",
+      "role": "spice"
+    },
+    {
+      "product": "oats",
+      "recipe": "oat_pancake",
+      "role": "key"
+    },
+    {
+      "product": "egg",
+      "recipe": "oat_pancake",
+      "role": "key"
+    },
+    {
+      "product": "milk",
+      "recipe": "oat_pancake",
+      "role": "key"
+    },
+    {
+      "product": "butter",
+      "recipe": "oat_pancake",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "oat_pancake",
+      "role": "spice"
+    },
+    {
+      "product": "spinach",
+      "recipe": "green_smoothie",
+      "role": "key"
+    },
+    {
+      "product": "banana",
+      "recipe": "green_smoothie",
+      "role": "key"
+    },
+    {
+      "product": "apple",
+      "recipe": "green_smoothie",
+      "role": "key"
+    },
+    {
+      "product": "water",
+      "recipe": "green_smoothie",
+      "role": "key"
+    },
+    {
+      "product": "honey",
+      "recipe": "green_smoothie",
+      "role": "optional"
+    },
+    {
+      "product": "beet",
+      "recipe": "vinaigrette",
+      "role": "key"
+    },
+    {
+      "product": "potato",
+      "recipe": "vinaigrette",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "vinaigrette",
+      "role": "key"
+    },
+    {
+      "product": "cucumber",
+      "recipe": "vinaigrette",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "vinaigrette",
+      "role": "optional"
+    },
+    {
+      "product": "sunflower_oil",
+      "recipe": "vinaigrette",
+      "role": "key"
+    },
+    {
+      "product": "vinegar",
+      "recipe": "vinaigrette",
+      "role": "spice"
+    },
+    {
+      "product": "salt",
+      "recipe": "vinaigrette",
+      "role": "spice"
+    },
+    {
+      "product": "rice",
+      "recipe": "fried_rice_veg",
+      "role": "key"
+    },
+    {
+      "product": "bell_pepper",
+      "recipe": "fried_rice_veg",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "fried_rice_veg",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "fried_rice_veg",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "fried_rice_veg",
+      "role": "optional"
+    },
+    {
+      "product": "soy_sauce",
+      "recipe": "fried_rice_veg",
+      "role": "key"
+    },
+    {
+      "product": "sunflower_oil",
+      "recipe": "fried_rice_veg",
+      "role": "key"
+    },
+    {
+      "product": "sesame",
+      "recipe": "fried_rice_veg",
+      "role": "optional"
+    },
+    {
+      "product": "apple",
+      "recipe": "apple_charlotte",
+      "role": "key"
+    },
+    {
+      "product": "wheat_flour",
+      "recipe": "apple_charlotte",
+      "role": "key"
+    },
+    {
+      "product": "egg",
+      "recipe": "apple_charlotte",
+      "role": "key"
+    },
+    {
+      "product": "sugar",
+      "recipe": "apple_charlotte",
+      "role": "key"
+    },
+    {
+      "product": "butter",
+      "recipe": "apple_charlotte",
+      "role": "optional"
+    },
+    {
+      "product": "turkey",
+      "recipe": "turkey_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "zucchini",
+      "recipe": "turkey_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "egg",
+      "recipe": "turkey_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "turkey_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "garlic",
+      "recipe": "turkey_cutlets",
+      "role": "optional"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "turkey_cutlets",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "turkey_cutlets",
+      "role": "spice"
+    },
+    {
+      "product": "pepper_black",
+      "recipe": "turkey_cutlets",
+      "role": "spice"
+    },
+    {
+      "product": "tomato",
+      "recipe": "tomato_basil_salad",
+      "role": "key"
+    },
+    {
+      "product": "basil",
+      "recipe": "tomato_basil_salad",
+      "role": "key"
+    },
+    {
+      "product": "onion",
+      "recipe": "tomato_basil_salad",
+      "role": "optional"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "tomato_basil_salad",
+      "role": "key"
+    },
+    {
+      "product": "vinegar",
+      "recipe": "tomato_basil_salad",
+      "role": "spice"
+    },
+    {
+      "product": "salt",
+      "recipe": "tomato_basil_salad",
+      "role": "spice"
+    },
+    {
+      "product": "cod",
+      "recipe": "cod_steamed",
+      "role": "key"
+    },
+    {
+      "product": "carrot",
+      "recipe": "cod_steamed",
+      "role": "key"
+    },
+    {
+      "product": "zucchini",
+      "recipe": "cod_steamed",
+      "role": "key"
+    },
+    {
+      "product": "lemon",
+      "recipe": "cod_steamed",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "cod_steamed",
+      "role": "key"
+    },
+    {
+      "product": "salt",
+      "recipe": "cod_steamed",
+      "role": "spice"
+    },
+    {
+      "product": "dill",
+      "recipe": "cod_steamed",
+      "role": "optional"
+    },
+    {
+      "product": "spinach",
+      "recipe": "spinach_cheese_salad",
+      "role": "key"
+    },
+    {
+      "product": "cheese",
+      "recipe": "spinach_cheese_salad",
+      "role": "key"
+    },
+    {
+      "product": "walnut",
+      "recipe": "spinach_cheese_salad",
+      "role": "key"
+    },
+    {
+      "product": "olive_oil",
+      "recipe": "spinach_cheese_salad",
+      "role": "key"
+    },
+    {
+      "product": "lemon",
+      "recipe": "spinach_cheese_salad",
+      "role": "optional"
+    },
+    {
+      "product": "salt",
+      "recipe": "spinach_cheese_salad",
+      "role": "spice"
+    }
+  ],
+  "ok": true,
+  "products": [
+    {
+      "category": "root_vegetable",
+      "id": "potato",
+      "kcal": 77,
+      "name": "Картофель",
+      "shelf_life": 90
+    },
+    {
+      "category": "root_vegetable",
+      "id": "carrot",
+      "kcal": 35,
+      "name": "Морковь",
+      "shelf_life": 60
+    },
+    {
+      "category": "root_vegetable",
+      "id": "beet",
+      "kcal": 43,
+      "name": "Свекла",
+      "shelf_life": 90
+    },
+    {
+      "category": "root_vegetable",
+      "id": "radish",
+      "kcal": 16,
+      "name": "Редис",
+      "shelf_life": 10
+    },
+    {
+      "category": "leafy",
+      "id": "cabbage",
+      "kcal": 28,
+      "name": "Капуста белокочанная",
+      "shelf_life": 45
+    },
+    {
+      "category": "leafy",
+      "id": "spinach",
+      "kcal": 23,
+      "name": "Шпинат",
+      "shelf_life": 5
+    },
+    {
+      "category": "leafy",
+      "id": "lettuce",
+      "kcal": 15,
+      "name": "Салат листовой",
+      "shelf_life": 5
+    },
+    {
+      "category": "nightshade",
+      "id": "tomato",
+      "kcal": 20,
+      "name": "Помидоры",
+      "shelf_life": 10
+    },
+    {
+      "category": "nightshade",
+      "id": "bell_pepper",
+      "kcal": 27,
+      "name": "Перец болгарский",
+      "shelf_life": 14
+    },
+    {
+      "category": "nightshade",
+      "id": "eggplant",
+      "kcal": 24,
+      "name": "Баклажан",
+      "shelf_life": 10
+    },
+    {
+      "category": "allium",
+      "id": "onion",
+      "kcal": 41,
+      "name": "Лук репчатый",
+      "shelf_life": 120
+    },
+    {
+      "category": "allium",
+      "id": "garlic",
+      "kcal": 143,
+      "name": "Чеснок",
+      "shelf_life": 150
+    },
+    {
+      "category": "squash",
+      "id": "zucchini",
+      "kcal": 24,
+      "name": "Кабачок",
+      "shelf_life": 14
+    },
+    {
+      "category": "squash",
+      "id": "pumpkin",
+      "kcal": 28,
+      "name": "Тыква",
+      "shelf_life": 90
+    },
+    {
+      "category": "squash",
+      "id": "cucumber",
+      "kcal": 15,
+      "name": "Огурцы",
+      "shelf_life": 10
+    },
+    {
+      "category": "fruit",
+      "id": "apple",
+      "kcal": 52,
+      "name": "Яблоки",
+      "shelf_life": 60
+    },
+    {
+      "category": "fruit",
+      "id": "lemon",
+      "kcal": 29,
+      "name": "Лимон",
+      "shelf_life": 30
+    },
+    {
+      "category": "fruit",
+      "id": "banana",
+      "kcal": 96,
+      "name": "Банан",
+      "shelf_life": 7
+    },
+    {
+      "category": "berry",
+      "id": "strawberry",
+      "kcal": 41,
+      "name": "Земляника садовая",
+      "shelf_life": 3
+    },
+    {
+      "category": "mushroom",
+      "id": "champignon",
+      "kcal": 22,
+      "name": "Шампиньоны",
+      "shelf_life": 7
+    },
+    {
+      "category": "mushroom",
+      "id": "porcini",
+      "kcal": 34,
+      "name": "Белые грибы",
+      "shelf_life": 3
+    },
+    {
+      "category": "red_meat",
+      "id": "beef",
+      "kcal": 187,
+      "name": "Говядина",
+      "shelf_life": 4
+    },
+    {
+      "category": "red_meat",
+      "id": "pork",
+      "kcal": 259,
+      "name": "Свинина",
+      "shelf_life": 4
+    },
+    {
+      "category": "poultry",
+      "id": "chicken",
+      "kcal": 190,
+      "name": "Курица",
+      "shelf_life": 3
+    },
+    {
+      "category": "poultry",
+      "id": "turkey",
+      "kcal": 157,
+      "name": "Индейка",
+      "shelf_life": 3
+    },
+    {
+      "category": "red_meat",
+      "id": "bacon",
+      "kcal": 417,
+      "name": "Бекон",
+      "shelf_life": 14
+    },
+    {
+      "category": "fish",
+      "id": "salmon",
+      "kcal": 208,
+      "name": "Лосось",
+      "shelf_life": 2
+    },
+    {
+      "category": "fish",
+      "id": "cod",
+      "kcal": 82,
+      "name": "Треска",
+      "shelf_life": 2
+    },
+    {
+      "category": "seafood",
+      "id": "shrimp",
+      "kcal": 99,
+      "name": "Креветки",
+      "shelf_life": 2
+    },
+    {
+      "category": "egg_cat",
+      "id": "egg",
+      "kcal": 157,
+      "name": "Яйцо куриное",
+      "shelf_life": 25
+    },
+    {
+      "category": "dairy",
+      "id": "milk",
+      "kcal": 64,
+      "name": "Молоко",
+      "shelf_life": 7
+    },
+    {
+      "category": "dairy",
+      "id": "cream",
+      "kcal": 206,
+      "name": "Сливки 20 процентов",
+      "shelf_life": 7
+    },
+    {
+      "category": "dairy",
+      "id": "butter",
+      "kcal": 748,
+      "name": "Масло сливочное",
+      "shelf_life": 30
+    },
+    {
+      "category": "fermented_dairy",
+      "id": "sour_cream",
+      "kcal": 206,
+      "name": "Сметана",
+      "shelf_life": 10
+    },
+    {
+      "category": "fermented_dairy",
+      "id": "yogurt",
+      "kcal": 66,
+      "name": "Йогурт натуральный",
+      "shelf_life": 10
+    },
+    {
+      "category": "hard_dairy",
+      "id": "cheese",
+      "kcal": 364,
+      "name": "Сыр твердый",
+      "shelf_life": 30
+    },
+    {
+      "category": "hard_dairy",
+      "id": "feta",
+      "kcal": 264,
+      "name": "Сыр фета",
+      "shelf_life": 14
+    },
+    {
+      "category": "hard_dairy",
+      "id": "parmesan",
+      "kcal": 392,
+      "name": "Пармезан",
+      "shelf_life": 60
+    },
+    {
+      "category": "gluten_grain",
+      "id": "wheat_flour",
+      "kcal": 334,
+      "name": "Мука пшеничная",
+      "shelf_life": 365
+    },
+    {
+      "category": "gluten_grain",
+      "id": "pasta",
+      "kcal": 337,
+      "name": "Макароны",
+      "shelf_life": 365
+    },
+    {
+      "category": "gluten_grain",
+      "id": "bread",
+      "kcal": 242,
+      "name": "Хлеб",
+      "shelf_life": 4
+    },
+    {
+      "category": "gluten_grain",
+      "id": "oats",
+      "kcal": 352,
+      "name": "Овсяные хлопья",
+      "shelf_life": 180
+    },
+    {
+      "category": "gluten_free_grain",
+      "id": "rice",
+      "kcal": 344,
+      "name": "Рис",
+      "shelf_life": 365
+    },
+    {
+      "category": "gluten_free_grain",
+      "id": "buckwheat",
+      "kcal": 308,
+      "name": "Крупа гречневая",
+      "shelf_life": 365
+    },
+    {
+      "category": "gluten_free_grain",
+      "id": "rice_flour",
+      "kcal": 366,
+      "name": "Мука рисовая",
+      "shelf_life": 240
+    },
+    {
+      "category": "legume",
+      "id": "lentils",
+      "kcal": 314,
+      "name": "Чечевица красная",
+      "shelf_life": 365
+    },
+    {
+      "category": "legume",
+      "id": "chickpeas",
+      "kcal": 364,
+      "name": "Нут",
+      "shelf_life": 365
+    },
+    {
+      "category": "legume",
+      "id": "beans",
+      "kcal": 298,
+      "name": "Фасоль",
+      "shelf_life": 365
+    },
+    {
+      "category": "nut",
+      "id": "walnut",
+      "kcal": 654,
+      "name": "Грецкий орех",
+      "shelf_life": 120
+    },
+    {
+      "category": "nut",
+      "id": "almond",
+      "kcal": 579,
+      "name": "Миндаль",
+      "shelf_life": 180
+    },
+    {
+      "category": "nut",
+      "id": "sesame",
+      "kcal": 573,
+      "name": "Кунжут",
+      "shelf_life": 180
+    },
+    {
+      "category": "oil",
+      "id": "olive_oil",
+      "kcal": 884,
+      "name": "Масло оливковое",
+      "shelf_life": 365
+    },
+    {
+      "category": "oil",
+      "id": "sunflower_oil",
+      "kcal": 899,
+      "name": "Масло подсолнечное",
+      "shelf_life": 365
+    },
+    {
+      "category": "oil",
+      "id": "coconut_milk",
+      "kcal": 230,
+      "name": "Молоко кокосовое",
+      "shelf_life": 14
+    },
+    {
+      "category": "spice",
+      "id": "salt",
+      "kcal": 0,
+      "name": "Соль",
+      "shelf_life": 3650
+    },
+    {
+      "category": "spice",
+      "id": "pepper_black",
+      "kcal": 251,
+      "name": "Перец черный",
+      "shelf_life": 720
+    },
+    {
+      "category": "spice",
+      "id": "paprika",
+      "kcal": 282,
+      "name": "Паприка",
+      "shelf_life": 540
+    },
+    {
+      "category": "spice",
+      "id": "bay_leaf",
+      "kcal": 313,
+      "name": "Лавровый лист",
+      "shelf_life": 720
+    },
+    {
+      "category": "spice",
+      "id": "cumin",
+      "kcal": 375,
+      "name": "Зира",
+      "shelf_life": 540
+    },
+    {
+      "category": "herb",
+      "id": "dill",
+      "kcal": 38,
+      "name": "Укроп",
+      "shelf_life": 5
+    },
+    {
+      "category": "herb",
+      "id": "parsley",
+      "kcal": 49,
+      "name": "Петрушка",
+      "shelf_life": 5
+    },
+    {
+      "category": "herb",
+      "id": "basil",
+      "kcal": 23,
+      "name": "Базилик",
+      "shelf_life": 4
+    },
+    {
+      "category": "sweetener",
+      "id": "sugar",
+      "kcal": 399,
+      "name": "Сахар",
+      "shelf_life": 1095
+    },
+    {
+      "category": "sweetener",
+      "id": "honey",
+      "kcal": 329,
+      "name": "Мед натуральный",
+      "shelf_life": 1095
+    },
+    {
+      "category": "sauce",
+      "id": "tomato_paste",
+      "kcal": 82,
+      "name": "Томатная паста",
+      "shelf_life": 60
+    },
+    {
+      "category": "sauce",
+      "id": "soy_sauce",
+      "kcal": 53,
+      "name": "Соевый соус",
+      "shelf_life": 365
+    },
+    {
+      "category": "sauce",
+      "id": "vinegar",
+      "kcal": 11,
+      "name": "Уксус столовый",
+      "shelf_life": 1095
+    },
+    {
+      "category": "sauce",
+      "id": "broth",
+      "kcal": 15,
+      "name": "Бульон",
+      "shelf_life": 3
+    },
+    {
+      "category": "other",
+      "id": "water",
+      "kcal": 0,
+      "name": "Вода",
+      "shelf_life": 3650
+    }
+  ],
+  "recipe_equipment": [
+    {
+      "equipment": "knife",
+      "recipe": "borsch"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "borsch"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "borsch"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "olivier"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "olivier"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "olivier"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "buckwheat_mushroom"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "buckwheat_mushroom"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "buckwheat_mushroom"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "omelette"
+    },
+    {
+      "equipment": "grater",
+      "recipe": "omelette"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "omelette"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "shakshuka"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "shakshuka"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "pasta_carbonara"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "pasta_carbonara"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "pasta_carbonara"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "pasta_pomodoro"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "pasta_pomodoro"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "pasta_pomodoro"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "risotto_mushroom"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "risotto_mushroom"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "greek_salad"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "greek_salad"
+    },
+    {
+      "equipment": "blender",
+      "recipe": "hummus"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "hummus"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "hummus"
+    },
+    {
+      "equipment": "blender",
+      "recipe": "lentil_soup"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "lentil_soup"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "lentil_soup"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "lentil_soup"
+    },
+    {
+      "equipment": "baking_tray",
+      "recipe": "baked_salmon"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "baked_salmon"
+    },
+    {
+      "equipment": "oven",
+      "recipe": "baked_salmon"
+    },
+    {
+      "equipment": "blender",
+      "recipe": "chicken_cutlets"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "chicken_cutlets"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "chicken_cutlets"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "beef_stew"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "beef_stew"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "beef_stew"
+    },
+    {
+      "equipment": "baking_tray",
+      "recipe": "ratatouille"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "ratatouille"
+    },
+    {
+      "equipment": "oven",
+      "recipe": "ratatouille"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "ratatouille"
+    },
+    {
+      "equipment": "blender",
+      "recipe": "pumpkin_soup"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "pumpkin_soup"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "pumpkin_soup"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "oat_pancake"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "oat_pancake"
+    },
+    {
+      "equipment": "blender",
+      "recipe": "green_smoothie"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "green_smoothie"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "vinaigrette"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "vinaigrette"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "vinaigrette"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "fried_rice_veg"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "fried_rice_veg"
+    },
+    {
+      "equipment": "pot",
+      "recipe": "fried_rice_veg"
+    },
+    {
+      "equipment": "baking_tray",
+      "recipe": "apple_charlotte"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "apple_charlotte"
+    },
+    {
+      "equipment": "mixer",
+      "recipe": "apple_charlotte"
+    },
+    {
+      "equipment": "oven",
+      "recipe": "apple_charlotte"
+    },
+    {
+      "equipment": "blender",
+      "recipe": "turkey_cutlets"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "turkey_cutlets"
+    },
+    {
+      "equipment": "grater",
+      "recipe": "turkey_cutlets"
+    },
+    {
+      "equipment": "pan",
+      "recipe": "turkey_cutlets"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "tomato_basil_salad"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "tomato_basil_salad"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "cod_steamed"
+    },
+    {
+      "equipment": "steamer",
+      "recipe": "cod_steamed"
+    },
+    {
+      "equipment": "bowl",
+      "recipe": "spinach_cheese_salad"
+    },
+    {
+      "equipment": "knife",
+      "recipe": "spinach_cheese_salad"
+    }
+  ],
+  "recipes": [
+    {
+      "cuisine": "russian",
+      "difficulty": "medium",
+      "dish_class": "soup",
+      "id": "borsch",
+      "name": "Борщ",
+      "portions": 6,
+      "time": 120
+    },
+    {
+      "cuisine": "russian",
+      "difficulty": "easy",
+      "dish_class": "salad",
+      "id": "olivier",
+      "name": "Салат Оливье",
+      "portions": 6,
+      "time": 60
+    },
+    {
+      "cuisine": "russian",
+      "difficulty": "easy",
+      "dish_class": "side",
+      "id": "buckwheat_mushroom",
+      "name": "Гречневая каша с грибами",
+      "portions": 2,
+      "time": 30
+    },
+    {
+      "cuisine": "french",
+      "difficulty": "easy",
+      "dish_class": "breakfast",
+      "id": "omelette",
+      "name": "Омлет с сыром",
+      "portions": 1,
+      "time": 10
+    },
+    {
+      "cuisine": "middle_east",
+      "difficulty": "easy",
+      "dish_class": "breakfast",
+      "id": "shakshuka",
+      "name": "Шакшука",
+      "portions": 2,
+      "time": 25
+    },
+    {
+      "cuisine": "italian",
+      "difficulty": "medium",
+      "dish_class": "main",
+      "id": "pasta_carbonara",
+      "name": "Паста карбонара",
+      "portions": 2,
+      "time": 25
+    },
+    {
+      "cuisine": "italian",
+      "difficulty": "easy",
+      "dish_class": "main",
+      "id": "pasta_pomodoro",
+      "name": "Паста с томатным соусом",
+      "portions": 2,
+      "time": 20
+    },
+    {
+      "cuisine": "italian",
+      "difficulty": "advanced",
+      "dish_class": "main",
+      "id": "risotto_mushroom",
+      "name": "Ризотто с белыми грибами",
+      "portions": 2,
+      "time": 45
+    },
+    {
+      "cuisine": "greek",
+      "difficulty": "easy",
+      "dish_class": "salad",
+      "id": "greek_salad",
+      "name": "Греческий салат",
+      "portions": 2,
+      "time": 15
+    },
+    {
+      "cuisine": "middle_east",
+      "difficulty": "easy",
+      "dish_class": "salad",
+      "id": "hummus",
+      "name": "Хумус",
+      "portions": 4,
+      "time": 20
+    },
+    {
+      "cuisine": "middle_east",
+      "difficulty": "easy",
+      "dish_class": "soup",
+      "id": "lentil_soup",
+      "name": "Суп-пюре из красной чечевицы",
+      "portions": 4,
+      "time": 35
+    },
+    {
+      "cuisine": "european",
+      "difficulty": "easy",
+      "dish_class": "main",
+      "id": "baked_salmon",
+      "name": "Лосось, запеченный с лимоном",
+      "portions": 2,
+      "time": 30
+    },
+    {
+      "cuisine": "russian",
+      "difficulty": "medium",
+      "dish_class": "main",
+      "id": "chicken_cutlets",
+      "name": "Котлеты из курицы",
+      "portions": 4,
+      "time": 40
+    },
+    {
+      "cuisine": "european",
+      "difficulty": "medium",
+      "dish_class": "main",
+      "id": "beef_stew",
+      "name": "Говядина, тушеная с овощами",
+      "portions": 4,
+      "time": 120
+    },
+    {
+      "cuisine": "french",
+      "difficulty": "medium",
+      "dish_class": "main",
+      "id": "ratatouille",
+      "name": "Рататуй",
+      "portions": 4,
+      "time": 60
+    },
+    {
+      "cuisine": "european",
+      "difficulty": "easy",
+      "dish_class": "soup",
+      "id": "pumpkin_soup",
+      "name": "Крем-суп из тыквы",
+      "portions": 4,
+      "time": 40
+    },
+    {
+      "cuisine": "modern",
+      "difficulty": "easy",
+      "dish_class": "breakfast",
+      "id": "oat_pancake",
+      "name": "Овсяноблин",
+      "portions": 1,
+      "time": 10
+    },
+    {
+      "cuisine": "modern",
+      "difficulty": "easy",
+      "dish_class": "drink",
+      "id": "green_smoothie",
+      "name": "Зеленый смузи",
+      "portions": 1,
+      "time": 5
+    },
+    {
+      "cuisine": "russian",
+      "difficulty": "easy",
+      "dish_class": "salad",
+      "id": "vinaigrette",
+      "name": "Винегрет",
+      "portions": 4,
+      "time": 50
+    },
+    {
+      "cuisine": "asian",
+      "difficulty": "easy",
+      "dish_class": "main",
+      "id": "fried_rice_veg",
+      "name": "Рис с овощами по-азиатски",
+      "portions": 2,
+      "time": 30
+    },
+    {
+      "cuisine": "russian",
+      "difficulty": "easy",
+      "dish_class": "baking",
+      "id": "apple_charlotte",
+      "name": "Шарлотка с яблоками",
+      "portions": 6,
+      "time": 60
+    },
+    {
+      "cuisine": "modern",
+      "difficulty": "medium",
+      "dish_class": "main",
+      "id": "turkey_cutlets",
+      "name": "Котлеты из индейки с кабачком",
+      "portions": 4,
+      "time": 35
+    },
+    {
+      "cuisine": "italian",
+      "difficulty": "easy",
+      "dish_class": "salad",
+      "id": "tomato_basil_salad",
+      "name": "Салат из помидоров с базиликом",
+      "portions": 2,
+      "time": 10
+    },
+    {
+      "cuisine": "european",
+      "difficulty": "easy",
+      "dish_class": "main",
+      "id": "cod_steamed",
+      "name": "Треска на пару с овощами",
+      "portions": 2,
+      "time": 35
+    },
+    {
+      "cuisine": "modern",
+      "difficulty": "easy",
+      "dish_class": "salad",
+      "id": "spinach_cheese_salad",
+      "name": "Салат со шпинатом, сыром и орехом",
+      "portions": 2,
+      "time": 15
+    }
+  ]
+}

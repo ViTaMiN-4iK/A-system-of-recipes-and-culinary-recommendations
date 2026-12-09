@@ -1,0 +1,76 @@
+# Секреты. Хранятся только локально, в репозиторий не попадают никогда.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+credentials.json
+secrets.*
+*_secret.*
+tokens.txt
+passwords.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.eggs/
+
+# Инструменты качества
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+bandit_report.json
+.hypothesis/
+
+# Артефакты прогонов. Крупные и воспроизводимые по зерну генератора,
+# поэтому в репозиторий не кладутся. Манифест прогона версионируется отдельно.
+data/profiles/
+data/raw/
+data/quarantine/
+# Наборы генератора: события, разметка, учетные записи. Воспроизводимы по
+# зерну, объем до 15 ГБ. Манифест прогона кладется в docs/plan отдельно
+data/quality/
+data/scale/
+data/control/
+models/artifacts/
+*.pt
+*.pth
+*.joblib
+reports/out/
+logs/
+*.log
+
+# Прототип. Живет в отдельном репозитории ViTaMiN-4iK/KR-2.0-, вложенный .git
+# превратил бы его в gitlink. Концептные документы ЛР1-ЛР6 и НИР
+# версионируются, прототип нет.
+Исходные данные/Cursovaya_2.0/
+
+# Промежуточные выгрузки docx в текст
+.cache/
+
+# Среда разработки
+.idea/
+.vscode/
+*.swp
+*~
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Локальные настройки агента. Список плагинов и проектные скилы
+# версионируются, персональные разрешения нет.
+.claude/settings.local.json

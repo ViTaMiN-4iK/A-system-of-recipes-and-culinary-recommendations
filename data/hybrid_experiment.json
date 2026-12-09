@@ -1,0 +1,195 @@
+{
+  "scenarios": 60,
+  "limit": 5,
+  "model_available": true,
+  "strategies": {
+    "logic": {
+      "scenarios_with_violations": 0,
+      "violation_rate": 0.0,
+      "violating_items": 0,
+      "violating_item_share": 0.0,
+      "mean_predicted_rating": 4.332456290542707,
+      "items_returned": 130,
+      "empty_outputs": 11,
+      "violation_kinds": {},
+      "mean_seconds_per_scenario": 0.0033338900073431434
+    },
+    "ml": {
+      "scenarios_with_violations": 60,
+      "violation_rate": 1.0,
+      "violating_items": 265,
+      "violating_item_share": 0.8833333333333333,
+      "mean_predicted_rating": 4.83159684993012,
+      "items_returned": 300,
+      "empty_outputs": 0,
+      "violation_kinds": {
+        "ingredients": 221,
+        "equipment": 121,
+        "diet": 46,
+        "allergen": 16,
+        "diet_kcal": 16
+      },
+      "mean_seconds_per_scenario": 0.0028377799938122433
+    },
+    "hybrid": {
+      "scenarios_with_violations": 0,
+      "violation_rate": 0.0,
+      "violating_items": 0,
+      "violating_item_share": 0.0,
+      "mean_predicted_rating": 4.339065373297191,
+      "items_returned": 130,
+      "empty_outputs": 11,
+      "violation_kinds": {},
+      "mean_seconds_per_scenario": 0.0031731600038862476
+    }
+  },
+  "alpha_sweep": [
+    {
+      "alpha": 0.0,
+      "mean_predicted_rating": 4.569975065293932,
+      "mean_prolog_score": 84.68749999999999,
+      "violating_items": 0,
+      "scenarios": 16
+    },
+    {
+      "alpha": 0.25,
+      "mean_predicted_rating": 4.564496867647761,
+      "mean_prolog_score": 85.84375,
+      "violating_items": 0,
+      "scenarios": 16
+    },
+    {
+      "alpha": 0.5,
+      "mean_predicted_rating": 4.544576511643449,
+      "mean_prolog_score": 86.75416666666666,
+      "violating_items": 0,
+      "scenarios": 16
+    },
+    {
+      "alpha": 0.75,
+      "mean_predicted_rating": 4.505430203369238,
+      "mean_prolog_score": 87.28750000000001,
+      "violating_items": 0,
+      "scenarios": 16
+    },
+    {
+      "alpha": 1.0,
+      "mean_predicted_rating": 4.403795664745378,
+      "mean_prolog_score": 87.5125,
+      "violating_items": 0,
+      "scenarios": 16
+    }
+  ],
+  "timing": {
+    "logic": 3.33,
+    "ml": 2.84,
+    "hybrid": 3.17
+  },
+  "empty_outputs": {},
+  "alpha_sweep_limit": 3,
+  "scenario_profile": {
+    "mean_feasible_recipes": 2.3666666666666667,
+    "max_feasible_recipes": 8,
+    "min_feasible_recipes": 0,
+    "scenarios_with_choice": 16,
+    "scenarios_total": 60
+  },
+  "query_stats": {
+    "api:catalog": {
+      "calls": 1,
+      "mean_ms": 2.334,
+      "min_ms": 2.334,
+      "max_ms": 2.334
+    },
+    "api:features": {
+      "calls": 1,
+      "mean_ms": 2.305,
+      "min_ms": 2.305,
+      "max_ms": 2.305
+    },
+    "api:profile": {
+      "calls": 238,
+      "mean_ms": 0.342,
+      "min_ms": 0.233,
+      "max_ms": 0.856
+    },
+    "api:recipe": {
+      "calls": 25,
+      "mean_ms": 0.279,
+      "min_ms": 0.203,
+      "max_ms": 0.716
+    },
+    "api:recommendations": {
+      "calls": 200,
+      "mean_ms": 1.557,
+      "min_ms": 0.121,
+      "max_ms": 5.459
+    },
+    "api:rejection": {
+      "calls": 800,
+      "mean_ms": 0.147,
+      "min_ms": 0.088,
+      "max_ms": 0.394
+    },
+    "api:survey": {
+      "calls": 60,
+      "mean_ms": 2.401,
+      "min_ms": 1.797,
+      "max_ms": 5.257
+    },
+    "default_profile": {
+      "calls": 1,
+      "mean_ms": 0.135,
+      "min_ms": 0.135,
+      "max_ms": 0.135
+    },
+    "set_allergens": {
+      "calls": 60,
+      "mean_ms": 0.019,
+      "min_ms": 0.015,
+      "max_ms": 0.038
+    },
+    "set_diets": {
+      "calls": 60,
+      "mean_ms": 0.021,
+      "min_ms": 0.016,
+      "max_ms": 0.044
+    },
+    "set_equipment": {
+      "calls": 60,
+      "mean_ms": 0.035,
+      "min_ms": 0.028,
+      "max_ms": 0.079
+    },
+    "set_pantry": {
+      "calls": 60,
+      "mean_ms": 0.092,
+      "min_ms": 0.064,
+      "max_ms": 0.152
+    },
+    "set_portions": {
+      "calls": 60,
+      "mean_ms": 0.018,
+      "min_ms": 0.015,
+      "max_ms": 0.035
+    },
+    "set_season": {
+      "calls": 60,
+      "mean_ms": 0.02,
+      "min_ms": 0.015,
+      "max_ms": 0.053
+    },
+    "set_skill": {
+      "calls": 60,
+      "mean_ms": 0.019,
+      "min_ms": 0.015,
+      "max_ms": 0.055
+    },
+    "set_time_limit": {
+      "calls": 60,
+      "mean_ms": 0.019,
+      "min_ms": 0.015,
+      "max_ms": 0.037
+    }
+  }
+}

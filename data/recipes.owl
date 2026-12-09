@@ -1,0 +1,3574 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://tsu.ru/ontologies/recipes.owl"
+         xmlns="http://tsu.ru/ontologies/recipes.owl#">
+
+<owl:Ontology rdf:about="http://tsu.ru/ontologies/recipes.owl"/>
+
+<owl:ObjectProperty rdf:about="#hasIngredient">
+  <rdfs:domain rdf:resource="#Dish"/>
+  <rdfs:range rdf:resource="#Product"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#requiresEquipment">
+  <rdfs:domain rdf:resource="#Dish"/>
+  <rdfs:range rdf:resource="#Equipment"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasRequiredIngredient">
+  <rdfs:subPropertyOf rdf:resource="#hasIngredient"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasKeyIngredient">
+  <rdfs:subPropertyOf rdf:resource="#hasRequiredIngredient"/>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#kcalPer100">
+  <rdfs:domain rdf:resource="#Product"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#shelfLifeDays">
+  <rdfs:domain rdf:resource="#Product"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#cookingTimeMinutes">
+  <rdfs:domain rdf:resource="#Dish"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#portionCount">
+  <rdfs:domain rdf:resource="#Dish"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#difficultyRank">
+  <rdfs:domain rdf:resource="#Dish"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#FoodItem">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Product">
+  <rdfs:subClassOf rdf:resource="#FoodItem"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Dish">
+  <rdfs:subClassOf rdf:resource="#FoodItem"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Equipment">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Food">
+  <rdfs:subClassOf rdf:resource="#Product"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Продукты питания</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Vegetable">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Овощи</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#RootVegetable">
+  <rdfs:subClassOf rdf:resource="#Vegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Корнеплоды</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Leafy">
+  <rdfs:subClassOf rdf:resource="#Vegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Листовые овощи</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Nightshade">
+  <rdfs:subClassOf rdf:resource="#Vegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Пасленовые</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Allium">
+  <rdfs:subClassOf rdf:resource="#Vegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Луковые</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Squash">
+  <rdfs:subClassOf rdf:resource="#Vegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Тыквенные</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Fruit">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Фрукты</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Berry">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ягоды</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Mushroom">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Грибы</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#AnimalProtein">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Животный белок</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Meat">
+  <rdfs:subClassOf rdf:resource="#AnimalProtein"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Мясо</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Poultry">
+  <rdfs:subClassOf rdf:resource="#Meat"/>
+  <owl:disjointWith rdf:resource="#RedMeat"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Птица</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#RedMeat">
+  <rdfs:subClassOf rdf:resource="#Meat"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Красное мясо</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Fish">
+  <rdfs:subClassOf rdf:resource="#AnimalProtein"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Рыба</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Seafood">
+  <rdfs:subClassOf rdf:resource="#AnimalProtein"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Морепродукты</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#EggCat">
+  <rdfs:subClassOf rdf:resource="#AnimalProtein"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Яйца</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Dairy">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Молочные продукты</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#HardDairy">
+  <rdfs:subClassOf rdf:resource="#Dairy"/>
+  <owl:disjointWith rdf:resource="#FermentedDairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сыры</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#FermentedDairy">
+  <rdfs:subClassOf rdf:resource="#Dairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кисломолочные продукты</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Grain">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Зерновые и крупы</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#GlutenGrain">
+  <rdfs:subClassOf rdf:resource="#Grain"/>
+  <owl:disjointWith rdf:resource="#GlutenFreeGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Глютеносодержащие злаки</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#GlutenFreeGrain">
+  <rdfs:subClassOf rdf:resource="#Grain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Безглютеновые крупы</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Legume">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Бобовые</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Nut">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Орехи и семена</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Oil">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Растительные масла</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Spice">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Специи и пряности</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Herb">
+  <rdfs:subClassOf rdf:resource="#Spice"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Свежая зелень</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Sweetener">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сладкое</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Sauce">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Соусы и концентраты</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#Other">
+  <rdfs:subClassOf rdf:resource="#Food"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Прочее</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#BakingDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">baking</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#BreakfastDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">breakfast</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#DrinkDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">drink</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#MainDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">main</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#SaladDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">salad</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#SideDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">side</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#SoupDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">soup</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#VeganDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Dish"/>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#AnimalProtein"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Dairy"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:hasValue rdf:resource="#honey"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Веганская</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#VegetarianDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Dish"/>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Meat"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Fish"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Seafood"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Вегетарианская</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#GlutenFreeDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Dish"/>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#GlutenGrain"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:hasValue rdf:resource="#soy_sauce"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Безглютеновая</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#KetoDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Dish"/>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Grain"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Legume"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Sweetener"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#RootVegetable"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Fruit"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Berry"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:hasValue rdf:resource="#pumpkin"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кетогенная</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="#LactoseFreeDish">
+  <rdfs:subClassOf rdf:resource="#Dish"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Dish"/>
+        <owl:Class>
+          <owl:complementOf>
+            <owl:Restriction>
+              <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+              <owl:someValuesFrom rdf:resource="#Dairy"/>
+            </owl:Restriction>
+          </owl:complementOf>
+        </owl:Class>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Безлактозная</rdfs:label>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#potato">
+  <rdf:type rdf:resource="#RootVegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Картофель</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">77</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#carrot">
+  <rdf:type rdf:resource="#RootVegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Морковь</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#beet">
+  <rdf:type rdf:resource="#RootVegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Свекла</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">43</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#radish">
+  <rdf:type rdf:resource="#RootVegetable"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Редис</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cabbage">
+  <rdf:type rdf:resource="#Leafy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Капуста белокочанная</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#spinach">
+  <rdf:type rdf:resource="#Leafy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Шпинат</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#lettuce">
+  <rdf:type rdf:resource="#Leafy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Салат листовой</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#tomato">
+  <rdf:type rdf:resource="#Nightshade"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Помидоры</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#bell_pepper">
+  <rdf:type rdf:resource="#Nightshade"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Перец болгарский</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#eggplant">
+  <rdf:type rdf:resource="#Nightshade"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Баклажан</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#onion">
+  <rdf:type rdf:resource="#Allium"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лук репчатый</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">41</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#garlic">
+  <rdf:type rdf:resource="#Allium"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Чеснок</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">143</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#zucchini">
+  <rdf:type rdf:resource="#Squash"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кабачок</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pumpkin">
+  <rdf:type rdf:resource="#Squash"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Тыква</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cucumber">
+  <rdf:type rdf:resource="#Squash"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Огурцы</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#apple">
+  <rdf:type rdf:resource="#Fruit"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Яблоки</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#lemon">
+  <rdf:type rdf:resource="#Fruit"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лимон</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">29</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#banana">
+  <rdf:type rdf:resource="#Fruit"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Банан</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">96</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#strawberry">
+  <rdf:type rdf:resource="#Berry"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Земляника садовая</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">41</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#champignon">
+  <rdf:type rdf:resource="#Mushroom"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Шампиньоны</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#porcini">
+  <rdf:type rdf:resource="#Mushroom"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Белые грибы</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#beef">
+  <rdf:type rdf:resource="#RedMeat"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Говядина</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">187</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pork">
+  <rdf:type rdf:resource="#RedMeat"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Свинина</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">259</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#chicken">
+  <rdf:type rdf:resource="#Poultry"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Курица</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">190</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#turkey">
+  <rdf:type rdf:resource="#Poultry"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Индейка</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">157</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#bacon">
+  <rdf:type rdf:resource="#RedMeat"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Бекон</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">417</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#salmon">
+  <rdf:type rdf:resource="#Fish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лосось</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">208</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cod">
+  <rdf:type rdf:resource="#Fish"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Треска</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#shrimp">
+  <rdf:type rdf:resource="#Seafood"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Креветки</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">99</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#egg">
+  <rdf:type rdf:resource="#EggCat"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Яйцо куриное</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">157</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#milk">
+  <rdf:type rdf:resource="#Dairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Молоко</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cream">
+  <rdf:type rdf:resource="#Dairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сливки 20 процентов</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">206</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#butter">
+  <rdf:type rdf:resource="#Dairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Масло сливочное</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">748</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sour_cream">
+  <rdf:type rdf:resource="#FermentedDairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сметана</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">206</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#yogurt">
+  <rdf:type rdf:resource="#FermentedDairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Йогурт натуральный</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">66</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cheese">
+  <rdf:type rdf:resource="#HardDairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сыр твердый</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">364</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#feta">
+  <rdf:type rdf:resource="#HardDairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сыр фета</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">264</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#parmesan">
+  <rdf:type rdf:resource="#HardDairy"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Пармезан</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">392</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#wheat_flour">
+  <rdf:type rdf:resource="#GlutenGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Мука пшеничная</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">334</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pasta">
+  <rdf:type rdf:resource="#GlutenGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Макароны</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">337</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#bread">
+  <rdf:type rdf:resource="#GlutenGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Хлеб</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">242</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#oats">
+  <rdf:type rdf:resource="#GlutenGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Овсяные хлопья</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">352</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">180</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#rice">
+  <rdf:type rdf:resource="#GlutenFreeGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Рис</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">344</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#buckwheat">
+  <rdf:type rdf:resource="#GlutenFreeGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Крупа гречневая</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">308</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#rice_flour">
+  <rdf:type rdf:resource="#GlutenFreeGrain"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Мука рисовая</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">366</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">240</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#lentils">
+  <rdf:type rdf:resource="#Legume"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Чечевица красная</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">314</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#chickpeas">
+  <rdf:type rdf:resource="#Legume"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Нут</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">364</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#beans">
+  <rdf:type rdf:resource="#Legume"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Фасоль</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">298</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#walnut">
+  <rdf:type rdf:resource="#Nut"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Грецкий орех</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">654</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#almond">
+  <rdf:type rdf:resource="#Nut"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Миндаль</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">579</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">180</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sesame">
+  <rdf:type rdf:resource="#Nut"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кунжут</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">573</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">180</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#olive_oil">
+  <rdf:type rdf:resource="#Oil"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Масло оливковое</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">884</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sunflower_oil">
+  <rdf:type rdf:resource="#Oil"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Масло подсолнечное</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">899</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#coconut_milk">
+  <rdf:type rdf:resource="#Oil"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Молоко кокосовое</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">230</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#salt">
+  <rdf:type rdf:resource="#Spice"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Соль</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3650</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pepper_black">
+  <rdf:type rdf:resource="#Spice"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Перец черный</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">251</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">720</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#paprika">
+  <rdf:type rdf:resource="#Spice"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Паприка</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">282</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#bay_leaf">
+  <rdf:type rdf:resource="#Spice"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лавровый лист</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">313</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">720</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cumin">
+  <rdf:type rdf:resource="#Spice"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Зира</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">375</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#dill">
+  <rdf:type rdf:resource="#Herb"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Укроп</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#parsley">
+  <rdf:type rdf:resource="#Herb"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Петрушка</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#basil">
+  <rdf:type rdf:resource="#Herb"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Базилик</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sugar">
+  <rdf:type rdf:resource="#Sweetener"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сахар</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">399</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1095</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#honey">
+  <rdf:type rdf:resource="#Sweetener"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Мед натуральный</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">329</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1095</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#tomato_paste">
+  <rdf:type rdf:resource="#Sauce"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Томатная паста</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#soy_sauce">
+  <rdf:type rdf:resource="#Sauce"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Соевый соус</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">53</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#vinegar">
+  <rdf:type rdf:resource="#Sauce"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Уксус столовый</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1095</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#broth">
+  <rdf:type rdf:resource="#Sauce"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Бульон</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#water">
+  <rdf:type rdf:resource="#Other"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Вода</rdfs:label>
+  <kcalPer100 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</kcalPer100>
+  <shelfLifeDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3650</shelfLifeDays>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#stove">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Плита</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#oven">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Духовка</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pan">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Сковорода</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pot">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кастрюля</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#baking_tray">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Противень</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#steamer">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Пароварка</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#blender">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Блендер</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#mixer">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Миксер</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#grater">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Терка</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#knife">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Нож</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#bowl">
+  <rdf:type rdf:resource="#Equipment"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Салатник</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#borsch">
+  <rdf:type rdf:resource="#SoupDish"/>
+  <hasIngredient rdf:resource="#beef"/>
+  <hasRequiredIngredient rdf:resource="#beef"/>
+  <hasKeyIngredient rdf:resource="#beef"/>
+  <hasIngredient rdf:resource="#beet"/>
+  <hasRequiredIngredient rdf:resource="#beet"/>
+  <hasKeyIngredient rdf:resource="#beet"/>
+  <hasIngredient rdf:resource="#cabbage"/>
+  <hasRequiredIngredient rdf:resource="#cabbage"/>
+  <hasKeyIngredient rdf:resource="#cabbage"/>
+  <hasIngredient rdf:resource="#potato"/>
+  <hasRequiredIngredient rdf:resource="#potato"/>
+  <hasKeyIngredient rdf:resource="#potato"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#tomato_paste"/>
+  <hasRequiredIngredient rdf:resource="#tomato_paste"/>
+  <hasKeyIngredient rdf:resource="#tomato_paste"/>
+  <hasIngredient rdf:resource="#water"/>
+  <hasRequiredIngredient rdf:resource="#water"/>
+  <hasKeyIngredient rdf:resource="#water"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <hasIngredient rdf:resource="#bay_leaf"/>
+  <hasRequiredIngredient rdf:resource="#bay_leaf"/>
+  <hasIngredient rdf:resource="#sour_cream"/>
+  <hasIngredient rdf:resource="#parsley"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beef"/>
+            <rdf:Description rdf:about="#beet"/>
+            <rdf:Description rdf:about="#cabbage"/>
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+            <rdf:Description rdf:about="#bay_leaf"/>
+            <rdf:Description rdf:about="#sour_cream"/>
+            <rdf:Description rdf:about="#parsley"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beef"/>
+            <rdf:Description rdf:about="#beet"/>
+            <rdf:Description rdf:about="#cabbage"/>
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+            <rdf:Description rdf:about="#bay_leaf"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beef"/>
+            <rdf:Description rdf:about="#beet"/>
+            <rdf:Description rdf:about="#cabbage"/>
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Борщ</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#olivier">
+  <rdf:type rdf:resource="#SaladDish"/>
+  <hasIngredient rdf:resource="#potato"/>
+  <hasRequiredIngredient rdf:resource="#potato"/>
+  <hasKeyIngredient rdf:resource="#potato"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#cucumber"/>
+  <hasRequiredIngredient rdf:resource="#cucumber"/>
+  <hasKeyIngredient rdf:resource="#cucumber"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#sour_cream"/>
+  <hasRequiredIngredient rdf:resource="#sour_cream"/>
+  <hasKeyIngredient rdf:resource="#sour_cream"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <hasIngredient rdf:resource="#dill"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#sour_cream"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+            <rdf:Description rdf:about="#dill"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#sour_cream"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#sour_cream"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Салат Оливье</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#buckwheat_mushroom">
+  <rdf:type rdf:resource="#SideDish"/>
+  <hasIngredient rdf:resource="#buckwheat"/>
+  <hasRequiredIngredient rdf:resource="#buckwheat"/>
+  <hasKeyIngredient rdf:resource="#buckwheat"/>
+  <hasIngredient rdf:resource="#champignon"/>
+  <hasRequiredIngredient rdf:resource="#champignon"/>
+  <hasKeyIngredient rdf:resource="#champignon"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#sunflower_oil"/>
+  <hasRequiredIngredient rdf:resource="#sunflower_oil"/>
+  <hasKeyIngredient rdf:resource="#sunflower_oil"/>
+  <hasIngredient rdf:resource="#water"/>
+  <hasRequiredIngredient rdf:resource="#water"/>
+  <hasKeyIngredient rdf:resource="#water"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#buckwheat"/>
+            <rdf:Description rdf:about="#champignon"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#buckwheat"/>
+            <rdf:Description rdf:about="#champignon"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#buckwheat"/>
+            <rdf:Description rdf:about="#champignon"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Гречневая каша с грибами</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#omelette">
+  <rdf:type rdf:resource="#BreakfastDish"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#milk"/>
+  <hasRequiredIngredient rdf:resource="#milk"/>
+  <hasKeyIngredient rdf:resource="#milk"/>
+  <hasIngredient rdf:resource="#cheese"/>
+  <hasRequiredIngredient rdf:resource="#cheese"/>
+  <hasKeyIngredient rdf:resource="#cheese"/>
+  <hasIngredient rdf:resource="#butter"/>
+  <hasRequiredIngredient rdf:resource="#butter"/>
+  <hasKeyIngredient rdf:resource="#butter"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#grater"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#cheese"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#grater"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#cheese"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#cheese"/>
+            <rdf:Description rdf:about="#butter"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Омлет с сыром</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#shakshuka">
+  <rdf:type rdf:resource="#BreakfastDish"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#tomato"/>
+  <hasRequiredIngredient rdf:resource="#tomato"/>
+  <hasKeyIngredient rdf:resource="#tomato"/>
+  <hasIngredient rdf:resource="#bell_pepper"/>
+  <hasRequiredIngredient rdf:resource="#bell_pepper"/>
+  <hasKeyIngredient rdf:resource="#bell_pepper"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasRequiredIngredient rdf:resource="#garlic"/>
+  <hasKeyIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#paprika"/>
+  <hasRequiredIngredient rdf:resource="#paprika"/>
+  <hasIngredient rdf:resource="#cumin"/>
+  <hasRequiredIngredient rdf:resource="#cumin"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#parsley"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#paprika"/>
+            <rdf:Description rdf:about="#cumin"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#parsley"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#paprika"/>
+            <rdf:Description rdf:about="#cumin"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Шакшука</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pasta_carbonara">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#pasta"/>
+  <hasRequiredIngredient rdf:resource="#pasta"/>
+  <hasKeyIngredient rdf:resource="#pasta"/>
+  <hasIngredient rdf:resource="#bacon"/>
+  <hasRequiredIngredient rdf:resource="#bacon"/>
+  <hasKeyIngredient rdf:resource="#bacon"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#parmesan"/>
+  <hasRequiredIngredient rdf:resource="#parmesan"/>
+  <hasKeyIngredient rdf:resource="#parmesan"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pasta"/>
+            <rdf:Description rdf:about="#bacon"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#parmesan"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pasta"/>
+            <rdf:Description rdf:about="#bacon"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#parmesan"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pasta"/>
+            <rdf:Description rdf:about="#bacon"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#parmesan"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Паста карбонара</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pasta_pomodoro">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#pasta"/>
+  <hasRequiredIngredient rdf:resource="#pasta"/>
+  <hasKeyIngredient rdf:resource="#pasta"/>
+  <hasIngredient rdf:resource="#tomato"/>
+  <hasRequiredIngredient rdf:resource="#tomato"/>
+  <hasKeyIngredient rdf:resource="#tomato"/>
+  <hasIngredient rdf:resource="#tomato_paste"/>
+  <hasRequiredIngredient rdf:resource="#tomato_paste"/>
+  <hasKeyIngredient rdf:resource="#tomato_paste"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasRequiredIngredient rdf:resource="#garlic"/>
+  <hasKeyIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#basil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pasta"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#basil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pasta"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pasta"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Паста с томатным соусом</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#risotto_mushroom">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#rice"/>
+  <hasRequiredIngredient rdf:resource="#rice"/>
+  <hasKeyIngredient rdf:resource="#rice"/>
+  <hasIngredient rdf:resource="#porcini"/>
+  <hasRequiredIngredient rdf:resource="#porcini"/>
+  <hasKeyIngredient rdf:resource="#porcini"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#butter"/>
+  <hasRequiredIngredient rdf:resource="#butter"/>
+  <hasKeyIngredient rdf:resource="#butter"/>
+  <hasIngredient rdf:resource="#parmesan"/>
+  <hasRequiredIngredient rdf:resource="#parmesan"/>
+  <hasKeyIngredient rdf:resource="#parmesan"/>
+  <hasIngredient rdf:resource="#broth"/>
+  <hasRequiredIngredient rdf:resource="#broth"/>
+  <hasKeyIngredient rdf:resource="#broth"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#rice"/>
+            <rdf:Description rdf:about="#porcini"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#parmesan"/>
+            <rdf:Description rdf:about="#broth"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#rice"/>
+            <rdf:Description rdf:about="#porcini"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#parmesan"/>
+            <rdf:Description rdf:about="#broth"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#rice"/>
+            <rdf:Description rdf:about="#porcini"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#parmesan"/>
+            <rdf:Description rdf:about="#broth"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ризотто с белыми грибами</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#greek_salad">
+  <rdf:type rdf:resource="#SaladDish"/>
+  <hasIngredient rdf:resource="#tomato"/>
+  <hasRequiredIngredient rdf:resource="#tomato"/>
+  <hasKeyIngredient rdf:resource="#tomato"/>
+  <hasIngredient rdf:resource="#cucumber"/>
+  <hasRequiredIngredient rdf:resource="#cucumber"/>
+  <hasKeyIngredient rdf:resource="#cucumber"/>
+  <hasIngredient rdf:resource="#bell_pepper"/>
+  <hasRequiredIngredient rdf:resource="#bell_pepper"/>
+  <hasKeyIngredient rdf:resource="#bell_pepper"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#feta"/>
+  <hasRequiredIngredient rdf:resource="#feta"/>
+  <hasKeyIngredient rdf:resource="#feta"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#lemon"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#feta"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#knife"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#feta"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#feta"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Греческий салат</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#hummus">
+  <rdf:type rdf:resource="#SaladDish"/>
+  <hasIngredient rdf:resource="#chickpeas"/>
+  <hasRequiredIngredient rdf:resource="#chickpeas"/>
+  <hasKeyIngredient rdf:resource="#chickpeas"/>
+  <hasIngredient rdf:resource="#sesame"/>
+  <hasRequiredIngredient rdf:resource="#sesame"/>
+  <hasKeyIngredient rdf:resource="#sesame"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasRequiredIngredient rdf:resource="#garlic"/>
+  <hasKeyIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#lemon"/>
+  <hasRequiredIngredient rdf:resource="#lemon"/>
+  <hasKeyIngredient rdf:resource="#lemon"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#cumin"/>
+  <hasRequiredIngredient rdf:resource="#cumin"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#blender"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#chickpeas"/>
+            <rdf:Description rdf:about="#sesame"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#cumin"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#blender"/>
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#chickpeas"/>
+            <rdf:Description rdf:about="#sesame"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#cumin"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#chickpeas"/>
+            <rdf:Description rdf:about="#sesame"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Хумус</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#lentil_soup">
+  <rdf:type rdf:resource="#SoupDish"/>
+  <hasIngredient rdf:resource="#lentils"/>
+  <hasRequiredIngredient rdf:resource="#lentils"/>
+  <hasKeyIngredient rdf:resource="#lentils"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#water"/>
+  <hasRequiredIngredient rdf:resource="#water"/>
+  <hasKeyIngredient rdf:resource="#water"/>
+  <hasIngredient rdf:resource="#cumin"/>
+  <hasRequiredIngredient rdf:resource="#cumin"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#blender"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#lentils"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#cumin"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#blender"/>
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#lentils"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#cumin"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#lentils"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Суп-пюре из красной чечевицы</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#baked_salmon">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#salmon"/>
+  <hasRequiredIngredient rdf:resource="#salmon"/>
+  <hasKeyIngredient rdf:resource="#salmon"/>
+  <hasIngredient rdf:resource="#lemon"/>
+  <hasRequiredIngredient rdf:resource="#lemon"/>
+  <hasKeyIngredient rdf:resource="#lemon"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <hasIngredient rdf:resource="#dill"/>
+  <requiresEquipment rdf:resource="#baking_tray"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#oven"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#salmon"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+            <rdf:Description rdf:about="#dill"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#baking_tray"/>
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#oven"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#salmon"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#salmon"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лосось, запеченный с лимоном</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#chicken_cutlets">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#chicken"/>
+  <hasRequiredIngredient rdf:resource="#chicken"/>
+  <hasKeyIngredient rdf:resource="#chicken"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#bread"/>
+  <hasRequiredIngredient rdf:resource="#bread"/>
+  <hasKeyIngredient rdf:resource="#bread"/>
+  <hasIngredient rdf:resource="#milk"/>
+  <hasRequiredIngredient rdf:resource="#milk"/>
+  <hasKeyIngredient rdf:resource="#milk"/>
+  <hasIngredient rdf:resource="#sunflower_oil"/>
+  <hasRequiredIngredient rdf:resource="#sunflower_oil"/>
+  <hasKeyIngredient rdf:resource="#sunflower_oil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#blender"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#chicken"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#bread"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#blender"/>
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#chicken"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#bread"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#chicken"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#bread"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Котлеты из курицы</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#beef_stew">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#beef"/>
+  <hasRequiredIngredient rdf:resource="#beef"/>
+  <hasKeyIngredient rdf:resource="#beef"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#tomato_paste"/>
+  <hasRequiredIngredient rdf:resource="#tomato_paste"/>
+  <hasKeyIngredient rdf:resource="#tomato_paste"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#sunflower_oil"/>
+  <hasRequiredIngredient rdf:resource="#sunflower_oil"/>
+  <hasKeyIngredient rdf:resource="#sunflower_oil"/>
+  <hasIngredient rdf:resource="#water"/>
+  <hasRequiredIngredient rdf:resource="#water"/>
+  <hasKeyIngredient rdf:resource="#water"/>
+  <hasIngredient rdf:resource="#bay_leaf"/>
+  <hasRequiredIngredient rdf:resource="#bay_leaf"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beef"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#bay_leaf"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beef"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#bay_leaf"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beef"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#tomato_paste"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Говядина, тушеная с овощами</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ratatouille">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#eggplant"/>
+  <hasRequiredIngredient rdf:resource="#eggplant"/>
+  <hasKeyIngredient rdf:resource="#eggplant"/>
+  <hasIngredient rdf:resource="#zucchini"/>
+  <hasRequiredIngredient rdf:resource="#zucchini"/>
+  <hasKeyIngredient rdf:resource="#zucchini"/>
+  <hasIngredient rdf:resource="#tomato"/>
+  <hasRequiredIngredient rdf:resource="#tomato"/>
+  <hasKeyIngredient rdf:resource="#tomato"/>
+  <hasIngredient rdf:resource="#bell_pepper"/>
+  <hasRequiredIngredient rdf:resource="#bell_pepper"/>
+  <hasKeyIngredient rdf:resource="#bell_pepper"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasRequiredIngredient rdf:resource="#garlic"/>
+  <hasKeyIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#basil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#baking_tray"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#oven"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#eggplant"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#basil"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#baking_tray"/>
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#oven"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#eggplant"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#eggplant"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Рататуй</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#pumpkin_soup">
+  <rdf:type rdf:resource="#SoupDish"/>
+  <hasIngredient rdf:resource="#pumpkin"/>
+  <hasRequiredIngredient rdf:resource="#pumpkin"/>
+  <hasKeyIngredient rdf:resource="#pumpkin"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#cream"/>
+  <hasRequiredIngredient rdf:resource="#cream"/>
+  <hasKeyIngredient rdf:resource="#cream"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#water"/>
+  <hasRequiredIngredient rdf:resource="#water"/>
+  <hasKeyIngredient rdf:resource="#water"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#blender"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pumpkin"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#cream"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#blender"/>
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pumpkin"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#cream"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#pumpkin"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#cream"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Крем-суп из тыквы</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#oat_pancake">
+  <rdf:type rdf:resource="#BreakfastDish"/>
+  <hasIngredient rdf:resource="#oats"/>
+  <hasRequiredIngredient rdf:resource="#oats"/>
+  <hasKeyIngredient rdf:resource="#oats"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#milk"/>
+  <hasRequiredIngredient rdf:resource="#milk"/>
+  <hasKeyIngredient rdf:resource="#milk"/>
+  <hasIngredient rdf:resource="#butter"/>
+  <hasRequiredIngredient rdf:resource="#butter"/>
+  <hasKeyIngredient rdf:resource="#butter"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#oats"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#oats"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#butter"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#oats"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#milk"/>
+            <rdf:Description rdf:about="#butter"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Овсяноблин</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#green_smoothie">
+  <rdf:type rdf:resource="#DrinkDish"/>
+  <hasIngredient rdf:resource="#spinach"/>
+  <hasRequiredIngredient rdf:resource="#spinach"/>
+  <hasKeyIngredient rdf:resource="#spinach"/>
+  <hasIngredient rdf:resource="#banana"/>
+  <hasRequiredIngredient rdf:resource="#banana"/>
+  <hasKeyIngredient rdf:resource="#banana"/>
+  <hasIngredient rdf:resource="#apple"/>
+  <hasRequiredIngredient rdf:resource="#apple"/>
+  <hasKeyIngredient rdf:resource="#apple"/>
+  <hasIngredient rdf:resource="#water"/>
+  <hasRequiredIngredient rdf:resource="#water"/>
+  <hasKeyIngredient rdf:resource="#water"/>
+  <hasIngredient rdf:resource="#honey"/>
+  <requiresEquipment rdf:resource="#blender"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#spinach"/>
+            <rdf:Description rdf:about="#banana"/>
+            <rdf:Description rdf:about="#apple"/>
+            <rdf:Description rdf:about="#water"/>
+            <rdf:Description rdf:about="#honey"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#blender"/>
+            <rdf:Description rdf:about="#knife"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#spinach"/>
+            <rdf:Description rdf:about="#banana"/>
+            <rdf:Description rdf:about="#apple"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#spinach"/>
+            <rdf:Description rdf:about="#banana"/>
+            <rdf:Description rdf:about="#apple"/>
+            <rdf:Description rdf:about="#water"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Зеленый смузи</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#vinaigrette">
+  <rdf:type rdf:resource="#SaladDish"/>
+  <hasIngredient rdf:resource="#beet"/>
+  <hasRequiredIngredient rdf:resource="#beet"/>
+  <hasKeyIngredient rdf:resource="#beet"/>
+  <hasIngredient rdf:resource="#potato"/>
+  <hasRequiredIngredient rdf:resource="#potato"/>
+  <hasKeyIngredient rdf:resource="#potato"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#cucumber"/>
+  <hasRequiredIngredient rdf:resource="#cucumber"/>
+  <hasKeyIngredient rdf:resource="#cucumber"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#sunflower_oil"/>
+  <hasRequiredIngredient rdf:resource="#sunflower_oil"/>
+  <hasKeyIngredient rdf:resource="#sunflower_oil"/>
+  <hasIngredient rdf:resource="#vinegar"/>
+  <hasRequiredIngredient rdf:resource="#vinegar"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beet"/>
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#vinegar"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beet"/>
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#vinegar"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#beet"/>
+            <rdf:Description rdf:about="#potato"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#cucumber"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Винегрет</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#fried_rice_veg">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#rice"/>
+  <hasRequiredIngredient rdf:resource="#rice"/>
+  <hasKeyIngredient rdf:resource="#rice"/>
+  <hasIngredient rdf:resource="#bell_pepper"/>
+  <hasRequiredIngredient rdf:resource="#bell_pepper"/>
+  <hasKeyIngredient rdf:resource="#bell_pepper"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#soy_sauce"/>
+  <hasRequiredIngredient rdf:resource="#soy_sauce"/>
+  <hasKeyIngredient rdf:resource="#soy_sauce"/>
+  <hasIngredient rdf:resource="#sunflower_oil"/>
+  <hasRequiredIngredient rdf:resource="#sunflower_oil"/>
+  <hasKeyIngredient rdf:resource="#sunflower_oil"/>
+  <hasIngredient rdf:resource="#sesame"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <requiresEquipment rdf:resource="#pot"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#rice"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#soy_sauce"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+            <rdf:Description rdf:about="#sesame"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#pan"/>
+            <rdf:Description rdf:about="#pot"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#rice"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#soy_sauce"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#rice"/>
+            <rdf:Description rdf:about="#bell_pepper"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#soy_sauce"/>
+            <rdf:Description rdf:about="#sunflower_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Рис с овощами по-азиатски</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#apple_charlotte">
+  <rdf:type rdf:resource="#BakingDish"/>
+  <hasIngredient rdf:resource="#apple"/>
+  <hasRequiredIngredient rdf:resource="#apple"/>
+  <hasKeyIngredient rdf:resource="#apple"/>
+  <hasIngredient rdf:resource="#wheat_flour"/>
+  <hasRequiredIngredient rdf:resource="#wheat_flour"/>
+  <hasKeyIngredient rdf:resource="#wheat_flour"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#sugar"/>
+  <hasRequiredIngredient rdf:resource="#sugar"/>
+  <hasKeyIngredient rdf:resource="#sugar"/>
+  <hasIngredient rdf:resource="#butter"/>
+  <requiresEquipment rdf:resource="#baking_tray"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#mixer"/>
+  <requiresEquipment rdf:resource="#oven"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#apple"/>
+            <rdf:Description rdf:about="#wheat_flour"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#sugar"/>
+            <rdf:Description rdf:about="#butter"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#baking_tray"/>
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#mixer"/>
+            <rdf:Description rdf:about="#oven"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#apple"/>
+            <rdf:Description rdf:about="#wheat_flour"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#sugar"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#apple"/>
+            <rdf:Description rdf:about="#wheat_flour"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#sugar"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Шарлотка с яблоками</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#turkey_cutlets">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#turkey"/>
+  <hasRequiredIngredient rdf:resource="#turkey"/>
+  <hasKeyIngredient rdf:resource="#turkey"/>
+  <hasIngredient rdf:resource="#zucchini"/>
+  <hasRequiredIngredient rdf:resource="#zucchini"/>
+  <hasKeyIngredient rdf:resource="#zucchini"/>
+  <hasIngredient rdf:resource="#egg"/>
+  <hasRequiredIngredient rdf:resource="#egg"/>
+  <hasKeyIngredient rdf:resource="#egg"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasRequiredIngredient rdf:resource="#onion"/>
+  <hasKeyIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#garlic"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#pepper_black"/>
+  <hasRequiredIngredient rdf:resource="#pepper_black"/>
+  <requiresEquipment rdf:resource="#blender"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#grater"/>
+  <requiresEquipment rdf:resource="#pan"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#turkey"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#garlic"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#blender"/>
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#grater"/>
+            <rdf:Description rdf:about="#pan"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#turkey"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#pepper_black"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#turkey"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#egg"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Котлеты из индейки с кабачком</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#tomato_basil_salad">
+  <rdf:type rdf:resource="#SaladDish"/>
+  <hasIngredient rdf:resource="#tomato"/>
+  <hasRequiredIngredient rdf:resource="#tomato"/>
+  <hasKeyIngredient rdf:resource="#tomato"/>
+  <hasIngredient rdf:resource="#basil"/>
+  <hasRequiredIngredient rdf:resource="#basil"/>
+  <hasKeyIngredient rdf:resource="#basil"/>
+  <hasIngredient rdf:resource="#onion"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#vinegar"/>
+  <hasRequiredIngredient rdf:resource="#vinegar"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#basil"/>
+            <rdf:Description rdf:about="#onion"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#vinegar"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#knife"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#basil"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#vinegar"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#tomato"/>
+            <rdf:Description rdf:about="#basil"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Салат из помидоров с базиликом</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#cod_steamed">
+  <rdf:type rdf:resource="#MainDish"/>
+  <hasIngredient rdf:resource="#cod"/>
+  <hasRequiredIngredient rdf:resource="#cod"/>
+  <hasKeyIngredient rdf:resource="#cod"/>
+  <hasIngredient rdf:resource="#carrot"/>
+  <hasRequiredIngredient rdf:resource="#carrot"/>
+  <hasKeyIngredient rdf:resource="#carrot"/>
+  <hasIngredient rdf:resource="#zucchini"/>
+  <hasRequiredIngredient rdf:resource="#zucchini"/>
+  <hasKeyIngredient rdf:resource="#zucchini"/>
+  <hasIngredient rdf:resource="#lemon"/>
+  <hasRequiredIngredient rdf:resource="#lemon"/>
+  <hasKeyIngredient rdf:resource="#lemon"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <hasIngredient rdf:resource="#dill"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <requiresEquipment rdf:resource="#steamer"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#cod"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+            <rdf:Description rdf:about="#dill"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#knife"/>
+            <rdf:Description rdf:about="#steamer"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#cod"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#cod"/>
+            <rdf:Description rdf:about="#carrot"/>
+            <rdf:Description rdf:about="#zucchini"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Треска на пару с овощами</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#spinach_cheese_salad">
+  <rdf:type rdf:resource="#SaladDish"/>
+  <hasIngredient rdf:resource="#spinach"/>
+  <hasRequiredIngredient rdf:resource="#spinach"/>
+  <hasKeyIngredient rdf:resource="#spinach"/>
+  <hasIngredient rdf:resource="#cheese"/>
+  <hasRequiredIngredient rdf:resource="#cheese"/>
+  <hasKeyIngredient rdf:resource="#cheese"/>
+  <hasIngredient rdf:resource="#walnut"/>
+  <hasRequiredIngredient rdf:resource="#walnut"/>
+  <hasKeyIngredient rdf:resource="#walnut"/>
+  <hasIngredient rdf:resource="#olive_oil"/>
+  <hasRequiredIngredient rdf:resource="#olive_oil"/>
+  <hasKeyIngredient rdf:resource="#olive_oil"/>
+  <hasIngredient rdf:resource="#lemon"/>
+  <hasIngredient rdf:resource="#salt"/>
+  <hasRequiredIngredient rdf:resource="#salt"/>
+  <requiresEquipment rdf:resource="#bowl"/>
+  <requiresEquipment rdf:resource="#knife"/>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#spinach"/>
+            <rdf:Description rdf:about="#cheese"/>
+            <rdf:Description rdf:about="#walnut"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#lemon"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#requiresEquipment"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#bowl"/>
+            <rdf:Description rdf:about="#knife"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasRequiredIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#spinach"/>
+            <rdf:Description rdf:about="#cheese"/>
+            <rdf:Description rdf:about="#walnut"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+            <rdf:Description rdf:about="#salt"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdf:type>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#hasKeyIngredient"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#spinach"/>
+            <rdf:Description rdf:about="#cheese"/>
+            <rdf:Description rdf:about="#walnut"/>
+            <rdf:Description rdf:about="#olive_oil"/>
+          </owl:oneOf>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdf:type>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Салат со шпинатом, сыром и орехом</rdfs:label>
+  <cookingTimeMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</cookingTimeMinutes>
+  <portionCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</portionCount>
+  <difficultyRank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</difficultyRank>
+</owl:NamedIndividual>
+
+<owl:AllDifferent>
+  <owl:distinctMembers rdf:parseType="Collection">
+    <rdf:Description rdf:about="#stove"/>
+    <rdf:Description rdf:about="#oven"/>
+    <rdf:Description rdf:about="#pan"/>
+    <rdf:Description rdf:about="#pot"/>
+    <rdf:Description rdf:about="#baking_tray"/>
+    <rdf:Description rdf:about="#steamer"/>
+    <rdf:Description rdf:about="#blender"/>
+    <rdf:Description rdf:about="#mixer"/>
+    <rdf:Description rdf:about="#grater"/>
+    <rdf:Description rdf:about="#knife"/>
+    <rdf:Description rdf:about="#bowl"/>
+  </owl:distinctMembers>
+</owl:AllDifferent>
+
+<owl:AllDifferent>
+  <owl:distinctMembers rdf:parseType="Collection">
+    <rdf:Description rdf:about="#potato"/>
+    <rdf:Description rdf:about="#carrot"/>
+    <rdf:Description rdf:about="#beet"/>
+    <rdf:Description rdf:about="#radish"/>
+    <rdf:Description rdf:about="#cabbage"/>
+    <rdf:Description rdf:about="#spinach"/>
+    <rdf:Description rdf:about="#lettuce"/>
+    <rdf:Description rdf:about="#tomato"/>
+    <rdf:Description rdf:about="#bell_pepper"/>
+    <rdf:Description rdf:about="#eggplant"/>
+    <rdf:Description rdf:about="#onion"/>
+    <rdf:Description rdf:about="#garlic"/>
+    <rdf:Description rdf:about="#zucchini"/>
+    <rdf:Description rdf:about="#pumpkin"/>
+    <rdf:Description rdf:about="#cucumber"/>
+    <rdf:Description rdf:about="#apple"/>
+    <rdf:Description rdf:about="#lemon"/>
+    <rdf:Description rdf:about="#banana"/>
+    <rdf:Description rdf:about="#strawberry"/>
+    <rdf:Description rdf:about="#champignon"/>
+    <rdf:Description rdf:about="#porcini"/>
+    <rdf:Description rdf:about="#beef"/>
+    <rdf:Description rdf:about="#pork"/>
+    <rdf:Description rdf:about="#chicken"/>
+    <rdf:Description rdf:about="#turkey"/>
+    <rdf:Description rdf:about="#bacon"/>
+    <rdf:Description rdf:about="#salmon"/>
+    <rdf:Description rdf:about="#cod"/>
+    <rdf:Description rdf:about="#shrimp"/>
+    <rdf:Description rdf:about="#egg"/>
+    <rdf:Description rdf:about="#milk"/>
+    <rdf:Description rdf:about="#cream"/>
+    <rdf:Description rdf:about="#butter"/>
+    <rdf:Description rdf:about="#sour_cream"/>
+    <rdf:Description rdf:about="#yogurt"/>
+    <rdf:Description rdf:about="#cheese"/>
+    <rdf:Description rdf:about="#feta"/>
+    <rdf:Description rdf:about="#parmesan"/>
+    <rdf:Description rdf:about="#wheat_flour"/>
+    <rdf:Description rdf:about="#pasta"/>
+    <rdf:Description rdf:about="#bread"/>
+    <rdf:Description rdf:about="#oats"/>
+    <rdf:Description rdf:about="#rice"/>
+    <rdf:Description rdf:about="#buckwheat"/>
+    <rdf:Description rdf:about="#rice_flour"/>
+    <rdf:Description rdf:about="#lentils"/>
+    <rdf:Description rdf:about="#chickpeas"/>
+    <rdf:Description rdf:about="#beans"/>
+    <rdf:Description rdf:about="#walnut"/>
+    <rdf:Description rdf:about="#almond"/>
+    <rdf:Description rdf:about="#sesame"/>
+    <rdf:Description rdf:about="#olive_oil"/>
+    <rdf:Description rdf:about="#sunflower_oil"/>
+    <rdf:Description rdf:about="#coconut_milk"/>
+    <rdf:Description rdf:about="#salt"/>
+    <rdf:Description rdf:about="#pepper_black"/>
+    <rdf:Description rdf:about="#paprika"/>
+    <rdf:Description rdf:about="#bay_leaf"/>
+    <rdf:Description rdf:about="#cumin"/>
+    <rdf:Description rdf:about="#dill"/>
+    <rdf:Description rdf:about="#parsley"/>
+    <rdf:Description rdf:about="#basil"/>
+    <rdf:Description rdf:about="#sugar"/>
+    <rdf:Description rdf:about="#honey"/>
+    <rdf:Description rdf:about="#tomato_paste"/>
+    <rdf:Description rdf:about="#soy_sauce"/>
+    <rdf:Description rdf:about="#vinegar"/>
+    <rdf:Description rdf:about="#broth"/>
+    <rdf:Description rdf:about="#water"/>
+  </owl:distinctMembers>
+</owl:AllDifferent>
+
+<owl:AllDifferent>
+  <owl:distinctMembers rdf:parseType="Collection">
+    <rdf:Description rdf:about="#borsch"/>
+    <rdf:Description rdf:about="#olivier"/>
+    <rdf:Description rdf:about="#buckwheat_mushroom"/>
+    <rdf:Description rdf:about="#omelette"/>
+    <rdf:Description rdf:about="#shakshuka"/>
+    <rdf:Description rdf:about="#pasta_carbonara"/>
+    <rdf:Description rdf:about="#pasta_pomodoro"/>
+    <rdf:Description rdf:about="#risotto_mushroom"/>
+    <rdf:Description rdf:about="#greek_salad"/>
+    <rdf:Description rdf:about="#hummus"/>
+    <rdf:Description rdf:about="#lentil_soup"/>
+    <rdf:Description rdf:about="#baked_salmon"/>
+    <rdf:Description rdf:about="#chicken_cutlets"/>
+    <rdf:Description rdf:about="#beef_stew"/>
+    <rdf:Description rdf:about="#ratatouille"/>
+    <rdf:Description rdf:about="#pumpkin_soup"/>
+    <rdf:Description rdf:about="#oat_pancake"/>
+    <rdf:Description rdf:about="#green_smoothie"/>
+    <rdf:Description rdf:about="#vinaigrette"/>
+    <rdf:Description rdf:about="#fried_rice_veg"/>
+    <rdf:Description rdf:about="#apple_charlotte"/>
+    <rdf:Description rdf:about="#turkey_cutlets"/>
+    <rdf:Description rdf:about="#tomato_basil_salad"/>
+    <rdf:Description rdf:about="#cod_steamed"/>
+    <rdf:Description rdf:about="#spinach_cheese_salad"/>
+  </owl:distinctMembers>
+</owl:AllDifferent>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Meat"/>
+    <rdf:Description rdf:about="#Fish"/>
+    <rdf:Description rdf:about="#Seafood"/>
+    <rdf:Description rdf:about="#EggCat"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#RootVegetable"/>
+    <rdf:Description rdf:about="#Leafy"/>
+    <rdf:Description rdf:about="#Nightshade"/>
+    <rdf:Description rdf:about="#Allium"/>
+    <rdf:Description rdf:about="#Squash"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Vegetable"/>
+    <rdf:Description rdf:about="#Fruit"/>
+    <rdf:Description rdf:about="#Berry"/>
+    <rdf:Description rdf:about="#Mushroom"/>
+    <rdf:Description rdf:about="#AnimalProtein"/>
+    <rdf:Description rdf:about="#Dairy"/>
+    <rdf:Description rdf:about="#Grain"/>
+    <rdf:Description rdf:about="#Legume"/>
+    <rdf:Description rdf:about="#Nut"/>
+    <rdf:Description rdf:about="#Oil"/>
+    <rdf:Description rdf:about="#Spice"/>
+    <rdf:Description rdf:about="#Sweetener"/>
+    <rdf:Description rdf:about="#Sauce"/>
+    <rdf:Description rdf:about="#Other"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Product"/>
+    <rdf:Description rdf:about="#Dish"/>
+    <rdf:Description rdf:about="#Equipment"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+
+</rdf:RDF>

@@ -1,0 +1,116 @@
+{
+  "naive": {
+    "diets": {
+      "vegan": {
+        "name": "Веганская",
+        "owl_count": 8,
+        "prolog_count": 9,
+        "agree": false,
+        "only_owl": [],
+        "only_prolog": [
+          "green_smoothie"
+        ]
+      },
+      "vegetarian": {
+        "name": "Вегетарианская",
+        "owl_count": 18,
+        "prolog_count": 18,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      },
+      "gluten_free": {
+        "name": "Безглютеновая",
+        "owl_count": 19,
+        "prolog_count": 19,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      },
+      "keto": {
+        "name": "Кетогенная",
+        "owl_count": 5,
+        "prolog_count": 7,
+        "agree": false,
+        "only_owl": [],
+        "only_prolog": [
+          "greek_salad",
+          "spinach_cheese_salad"
+        ]
+      },
+      "lactose_free": {
+        "name": "Безлактозная",
+        "owl_count": 14,
+        "prolog_count": 16,
+        "agree": false,
+        "only_owl": [],
+        "only_prolog": [
+          "apple_charlotte",
+          "borsch"
+        ]
+      }
+    },
+    "agreement": false,
+    "ontology_statistics": {
+      "classes": 47,
+      "object_properties": 4,
+      "data_properties": 5,
+      "individuals": 105
+    },
+    "variant": "naive",
+    "variant_title": "по всему составу блюда (hasIngredient)"
+  },
+  "role_aware": {
+    "diets": {
+      "vegan": {
+        "name": "Веганская",
+        "owl_count": 9,
+        "prolog_count": 9,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      },
+      "vegetarian": {
+        "name": "Вегетарианская",
+        "owl_count": 18,
+        "prolog_count": 18,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      },
+      "gluten_free": {
+        "name": "Безглютеновая",
+        "owl_count": 19,
+        "prolog_count": 19,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      },
+      "keto": {
+        "name": "Кетогенная",
+        "owl_count": 7,
+        "prolog_count": 7,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      },
+      "lactose_free": {
+        "name": "Безлактозная",
+        "owl_count": 16,
+        "prolog_count": 16,
+        "agree": true,
+        "only_owl": [],
+        "only_prolog": []
+      }
+    },
+    "agreement": true,
+    "ontology_statistics": {
+      "classes": 47,
+      "object_properties": 4,
+      "data_properties": 5,
+      "individuals": 105
+    },
+    "variant": "role_aware",
+    "variant_title": "только по обязательным ингредиентам (hasRequiredIngredient)"
+  }
+}
